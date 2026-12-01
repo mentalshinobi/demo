@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Подольск-Сервис — автосервис, Подольск | Ремонт выхлопа</title>
+  <meta name="description" content="Подольск-Сервис — автосервис, Подольск. Подольск, Домодедовское шоссе, 17, стр. 2. Рейтинг 4,9, 203 отзыва на Яндекс Картах.">
+  <style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-block: 1.25rem 5.75rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+:root {
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mono: ui-monospace, Consolas, "Courier New", monospace;
+  --gutter: clamp(1rem, 4.5vw, 4rem);
+  --heading: var(--sans);
+  --round: .45rem;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--heading); }
+h2 { font-size: clamp(2rem, 2.8vw + 1.25rem, 3.75rem); line-height: 1.08; letter-spacing: -.042em; font-weight: var(--weight, 650); }
+address { font-style: normal; }
+.wrap { width: min(calc(100% - var(--gutter) - var(--gutter)), 78rem); margin-inline: auto; }
+.symbols { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+.ico { display: inline-block; flex: none; width: 1.18em; height: 1.18em; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.skip { position: fixed; top: .6rem; left: .65rem; z-index: 20; transform: translateY(-180%); padding: .6rem 1rem; color: var(--on-accent); background: var(--accent); }
+.skip:focus { transform: none; }
+.site-head { background: var(--paper); border-bottom: 1px solid var(--line); }
+.top { min-height: 3.9rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.identity { display: inline-flex; min-height: 44px; align-items: center; gap: .46rem; flex-shrink: 0; }
+.brand-mark { width: clamp(1.65rem, 3vw, 2.15rem); height: auto; color: var(--accent-ink); }
+.wordmark { font-family: var(--heading); font-size: clamp(1.12rem, 1.7vw, 1.7rem); font-weight: var(--brand-weight, 700); letter-spacing: -.05em; line-height: 1.1; }
+.head-nav { display: flex; gap: clamp(.65rem, 2.5vw, 2.15rem); align-items: center; }
+.head-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; font-weight: 550; color: var(--secondary); }
+.head-nav a:hover, .number:hover { color: var(--accent-ink); }
+.head-nav .why-link, .head-call { display: none; }
+.hero { position: relative; }
+.hero-layout { display: grid; align-items: center; gap: 1.65rem; padding-block: clamp(1.55rem, 4vw, 4rem); }
+.hero-copy, .art, .service, .contact-grid > *, .facts > * { min-width: 0; }
+.kicker { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; color: var(--accent-ink); font-size: .8rem; font-weight: 650; text-transform: uppercase; letter-spacing: .11em; }
+.kicker::before { content: ""; width: 1.9rem; height: 2px; background: currentColor; }
+h1 { margin-block: .85rem 1.05rem; font-size: var(--title-size, clamp(2.38rem, 3.48vw + 1.5rem, 4.85rem)); line-height: 1.01; letter-spacing: -.055em; font-weight: var(--weight, 700); }
+h1 .line, h1 em { display: block; }
+h1 em { font-style: var(--em-style, normal); color: var(--accent-ink); font-weight: inherit; }
+.intro { color: var(--secondary); max-width: 50ch; font-size: clamp(1rem, .45vw + .92rem, 1.2rem); line-height: 1.52; }
+.rating { display: flex; align-items: center; flex-wrap: wrap; gap: .46rem; margin-block: 1.08rem; font-size: .9rem; line-height: 1.45; }
+.rating .ico { width: 1.1rem; height: 1.1rem; color: var(--star, var(--accent-ink)); }
+.rating strong { font-family: var(--sans); font-size: 1.03rem; font-variant-numeric: tabular-nums; }
+.rating .count { padding-inline-start: .65rem; margin-left: .14rem; border-inline-start: 1px solid var(--edge); color: var(--secondary); }
+.actions, .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.button, .head-call { align-items: center; justify-content: center; gap: .45rem; min-height: 46px; border: 1px solid var(--edge); border-radius: var(--round); font-weight: 650; }
+.button { display: inline-flex; padding: .66rem clamp(.62rem, 1.45vw, 1.22rem); font-size: clamp(.875rem, .25vw + .82rem, 1rem); line-height: 1.18; text-align: center; }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.button.secondary, .head-call { background: var(--button-bg, transparent); color: var(--ink); }
+.button:hover, .head-call:hover { background: var(--hover); border-color: var(--accent-ink); color: var(--ink); }
+.button.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }
+.button:active { transform: translateY(1px); }
+.concept { display: inline-flex; align-items: flex-start; gap: .42rem; max-width: 31rem; margin-top: 1rem; padding: .42rem .61rem; border: 1px solid var(--line); border-radius: var(--badge-round, .35rem); background: var(--tag); color: var(--secondary); font-size: .78rem; line-height: 1.42; }
+.concept .ico { margin-top: .13rem; }
+.art { align-self: stretch; position: relative; display: flex; flex-direction: column; justify-content: center; }
+.art-frame { position: relative; isolation: isolate; overflow: hidden; height: clamp(13.5rem, 63vw, 22rem); background: var(--art-bg); }
+.art-frame > svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+figcaption { display: flex; align-items: center; gap: .65rem; margin-top: .67rem; font-size: .78rem; line-height: 1.35; color: var(--secondary); }
+figcaption::before { content: ""; width: 1.85rem; height: 1px; background: currentColor; }
+.services, .proof, .contact { padding-block: clamp(2.7rem, 5.3vw, 5rem); }
+.section-title { margin-bottom: clamp(1.2rem, 2.5vw, 2.2rem); }
+.service-list { display: grid; gap: .6rem; list-style: none; padding: 0; }
+.service { display: flex; align-items: center; gap: .85rem; min-height: 4.6rem; padding: 1rem; border: 1px solid var(--line); background: var(--surface); }
+.service-symbol { flex: 0 0 auto; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; color: var(--accent-ink); }
+.service-symbol .ico { width: 1.5rem; height: 1.5rem; }
+.service h3 { font-size: 1.05rem; line-height: 1.28; letter-spacing: -.016em; font-weight: 600; }
+.proof { background: var(--tint); border-block: 1px solid var(--line); }
+.proof-grid { display: grid; gap: 1.3rem; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem .8rem; }
+.fact { display: flex; flex-direction: column-reverse; gap: .35rem; padding-top: .7rem; border-top: 1px solid var(--edge); justify-content: flex-end; }
+.fact:last-child { grid-column: 1 / -1; }
+.fact dt, .details dt { color: var(--secondary); font-size: .88rem; line-height: 1.4; }
+.fact dd { font-family: var(--heading); font-size: clamp(1.85rem, 2.4vw + .75rem, 3rem); line-height: 1.1; font-weight: var(--weight, 650); letter-spacing: -.045em; }
+.contact-grid { display: grid; gap: 1.6rem; }
+.number { display: inline-flex; align-items: center; min-height: 44px; margin-block: .5rem .7rem; font-variant-numeric: lining-nums; font-family: var(--heading); font-weight: var(--weight, 650); letter-spacing: -.045em; font-size: clamp(1.55rem, 2.1vw + .9rem, 2.9rem); }
+.details { display: grid; gap: .85rem; }
+.details dd { margin-top: .2rem; font-size: 1.05rem; }
+.map-link { margin-top: 1.05rem; }
+.site-foot { border-top: 1px solid var(--line); padding-block: 1.2rem calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 2rem; }
+.foot-name { font-family: var(--heading); font-weight: var(--brand-weight, 700); }
+.site-foot small { color: var(--secondary); font-size: .79rem; }
+.mobile-bar { position: fixed; inset: auto 0 0; z-index: 5; border-top: 1px solid var(--edge); background: var(--paper); padding: .5rem max(.55rem, env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom, 0px)) max(.55rem, env(safe-area-inset-left)); display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: .38rem; }
+.mobile-bar .button { min-height: 44px; padding: .56rem .2rem; gap: .3rem; white-space: nowrap; font-size: .875rem; }
+@media (min-width: 36rem) {
+  .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts { grid-template-columns: 1fr 1fr 1.2fr; }
+  .fact:last-child { grid-column: auto; }
+}
+@media (min-width: 48rem) {
+  html { scroll-padding-bottom: 1.25rem; }
+  .mobile-bar { display: none; }
+  .top { min-height: 4.7rem; }
+  .head-nav .why-link, .head-call { display: inline-flex; }
+  .head-call { font-size: .9rem; padding: .6rem .9rem; }
+  .hero-layout { grid-template-columns: 1.1fr 1fr; gap: clamp(1.4rem, 3.8vw, 4rem); }
+  .art-frame { height: auto; aspect-ratio: 1.24; }
+  .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; gap: 4rem; }
+  .site-foot { padding-block: 1.5rem; }
+}
+@media (min-width: 64rem) {
+  .service-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .service { align-items: flex-start; flex-direction: column; min-height: 8.5rem; gap: 1.1rem; padding: 1.25rem; }
+  .service h3 { font-size: 1.15rem; }
+  .proof-grid { grid-template-columns: .75fr 2fr; align-items: start; gap: 2.25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a { transition: background-color .16s ease, color .16s ease, border-color .16s ease; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 27rem) {
+  .actions:has(> :nth-child(3)) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .33rem; }
+  .actions:has(> :nth-child(3)) .button { padding-inline: .19rem; gap: .28rem; font-size: .875rem; }
+}
+
+.identity { flex-shrink: 1; min-width: 0; }
+.brand-mark { flex: none; }
+.head-nav { flex: none; }
+.number, .head-call, .phone-list a { white-space: nowrap; }
+.actions:has(> :nth-child(3)) .button, .mobile-bar .button { min-width: 0; }
+.art-frame { height: auto; aspect-ratio: 27 / 19; }
+.art-frame > svg { width: 100%; height: 100%; display: block; }
+.fact dd.time { font-family: var(--sans); font-size: clamp(1.3rem, 2.2vw, 2.15rem); letter-spacing: -.038em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fact dd.schedule { display: grid; gap: .26rem; font-size: clamp(1.02rem, 1.45vw, 1.45rem); letter-spacing: -.025em; }
+.schedule span { display: flex; align-items: baseline; gap: .48rem; }
+.schedule b { width: 3.1em; color: var(--secondary); font: 550 .84rem/1.35 var(--sans); }
+.facts:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.facts:has(> :nth-child(2):last-child) .fact { grid-column: auto; }
+.contact-actions { margin-top: .45rem; }
+.phone-list { list-style: none; padding: 0; margin: -.25rem 0 .45rem; }
+.phone-list a, .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+.phone-list a { font: 600 clamp(1.05rem, 1.5vw, 1.35rem)/1.3 var(--sans); font-variant-numeric: tabular-nums; }
+.text-link, .phone-list a { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin-top: .35rem; }
+.contact-links a { color: var(--accent-ink); font-size: .96rem; overflow-wrap: anywhere; }
+.contact-links a:hover, .phone-list a:hover { color: var(--ink); }
+.hours-lines span { display: block; }
+.foot-row { flex-direction: column; align-items: flex-start; gap: .36rem; }
+.foot-credit { margin-top: .35rem; }
+.foot-credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.foot-credit a:hover { color: var(--ink); }
+@media (min-width: 48rem) {
+  .hero-layout { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); }
+  .foot-row { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 1.6rem; }
+  .foot-row small, .foot-credit { text-align: right; }
+}
+@media (max-width: 24rem) {
+  .top { gap: .4rem; }
+  .head-nav { gap: .55rem; }
+  .head-nav a { font-size: .82rem; }
+  .brand-mark { width: 1.4rem; }
+  .wordmark { font-size: 1.04rem; }
+}
+
+:root {
+  color-scheme: dark;
+  --paper: #14231d; --ink: #f4f1de; --secondary: #c3cabc; --line: #415248; --edge: #737f69;
+  --surface: #1b2e25; --tint: #203429; --tag: #23382e; --accent: #e5c786; --accent-hover: #f1dba4;
+  --accent-ink: #edd49a; --on-accent: #292715; --focus: #ffe8b7; --hover: #324a3b;
+  --art-bg: #243d30;
+  --round: .22rem; --weight: 680; --brand-weight: 720;
+}
+
+.hero { background: linear-gradient(110deg, #203323, var(--paper) 63%); border-bottom: 1px solid var(--line); }
+.kicker, figcaption, .fact dt { font-family: var(--mono); }
+.kicker::before { width: 1.1rem; height: .55rem; background: repeating-linear-gradient(120deg, var(--accent) 0 3px, transparent 3px 6px); }
+.art-frame { border: 1px solid #6c8065; }
+figcaption { margin-top: 0; padding: .6rem .85rem; background: var(--surface); border: 1px solid #6c8065; border-top: 0; }
+.service { border-radius: .12rem; border-top-color: var(--edge); }
+.service-symbol { border: 1px solid var(--edge); border-radius: 50%; }
+@media (min-width: 64rem) { .service { min-height: 8rem; } }
+@media (max-width: 23rem) {
+  .actions:has(> :nth-child(3)) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+  .actions:has(> :nth-child(3)) .primary { grid-column: 1 / -1; }
+  .mobile-bar:has(> :nth-child(3)) { grid-template-columns: minmax(0, 1.09fr) minmax(0, 1fr) minmax(0, .91fr); }
+  .mobile-bar:has(> :nth-child(3)) .button { padding-inline: .12rem; gap: .2rem; }
+  .mobile-bar:has(> :nth-child(3)) .ico { width: 1rem; height: 1rem; }
+}
+  </style>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7 3 2.4 4.8-2.1 2.1c1.4 3 3.8 5.4 6.8 6.8l2.1-2.1L21 17l-.8 3.1c-.2.9-1 1.4-1.9 1.3C10 20.6 3.4 14 2.6 5.7c-.1-.9.4-1.7 1.3-1.9z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path d="m3 21 1.5-5a8.6 8.6 0 1 1 3.5 3.5z"/><path d="M9 7.7c-.8.1-1.4.8-1.2 1.8.6 3.3 3.2 6 6.5 6.8.9.2 1.6-.4 1.8-1.2l.1-.6-2.1-1-1 1c-1.6-.8-2.5-1.7-3.3-3.3l.8-.9-1-2.4z"/></symbol>
+      <symbol id="i-viber" viewBox="0 0 24 24"><path d="M7.5 3.8q4.7-1.6 9.5.1c2.6.9 3.8 3.2 3.8 7.3 0 3.8-1.3 6.4-4.3 7.3-2.2.6-4.4.7-6.1.5l-3.8 3 .3-4C4.5 16.9 3.3 15 3.3 11.1c0-3.6 1.4-6.3 4.2-7.3Z"/><path d="m8.2 8.3 1.4-.7 1.3 2-1 .9q1.1 2.4 3.6 3.5l1-1 1.9 1.3-.6 1.4q-.6.7-1.5.4-4.6-1.4-6.4-6-.4-1.1.3-1.8Zm5-1.5q3 .3 3.3 3.6"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="m2.8 6.2 6-2.6 6.4 2.7 6-2.6v14.4l-6 2.6-6.4-2.7-6 2.6zM8.8 3.6V18m6.4-11.7v14.4"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 1.5 3.1 6.3 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1z"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.7"/><path d="M12 11v5m0-8.5v.1"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><rect x="5" y="4.3" width="14" height="17" rx="2"/><rect x="9" y="2.7" width="6" height="3.3" rx="1"/><path d="m8.6 13 2.3 2.3 4.5-5"/></symbol>
+      <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2.4v19.2M3.7 7.2l16.6 9.6M3.7 16.8l16.6-9.6M9.6 4.2 12 6.6l2.4-2.4m-4.8 15.6 2.4-2.4 2.4 2.4M4.6 10l3.2-.8-.8-3.1m13.3 7.8-3.2.9.8 3.1M7 17.9l.8-3.1-3.2-.9m13.3-7.8-.8 3.1 3.2.8"/></symbol>
+      <symbol id="i-exhaust" viewBox="0 0 24 24"><path d="M2 16h4l2.8-2.8m6.4-3.5L18 7h4M6.9 13l4.4-5.3a2 2 0 0 1 2.8-.3l2.6 2.2a2 2 0 0 1 .3 2.8l-4.4 5.3a2 2 0 0 1-2.8.3l-2.6-2.2a2 2 0 0 1-.3-2.8z"/></symbol>
+      <symbol id="i-disc" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8.4"/><circle cx="11" cy="13" r="3.4"/><path d="M12.4 4.5 14 2.7c4.3 1 6.9 3.9 7.3 8.1l-2.1 1.1M6.6 9.2l.9-.7m6.1 9.2.9-.6"/></symbol>
+      <symbol id="i-bumper" viewBox="0 0 24 24"><path d="M3.2 10.4c.1-2 2.6-3.7 4.5-3.7h8.6c1.9 0 4.4 1.7 4.5 3.7l.5 6.5-3.8 1.7-.7-2.3H7.2l-.7 2.3-3.8-1.7zM3.3 11l4 1m13.4-1-4 1m-7.8.7h6.2"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="5.5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="18.5" cy="5" r="2"/><circle cx="5.5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><path d="M5.5 7v10M12 7v10M18.5 7v5h-13"/></symbol>
+      <symbol id="i-engine" viewBox="0 0 24 24"><path d="M5 8.2h3L10.1 6h6l2.3 2.6h2.3v8.9h-3.4l-1.6 1.4H9l-3.9-3.4zm6-4.8h4.2M13 3.4V6M2.4 9.7v6.2m0-3.2H5m8.5-3.9-2.2 3.8h3.3l-2.2 3.8"/></symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.4 4a5.6 5.6 0 0 1 5.2-.1l-3.5 3.5 1 2.9 2.7.8 2.2-2.2a5.6 5.6 0 0 1-7.3 6.1l-6.8 6.6a2.1 2.1 0 0 1-3-3l6.6-6.6A5.6 5.6 0 0 1 14.4 4z"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-head">
+    <div class="wrap top">
+      <a class="identity" href="#start" aria-label="Подольск-Сервис, к началу страницы">
+        <svg class="brand-mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 24h7l4-7h8l4-7h7m-25 16 6-10m4 8 7-12"/><path d="M10 19.5h11.5v5H9.8z" fill="currentColor" stroke="none"/></svg>
+        <span class="wordmark">Подольск-Сервис</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#services">Услуги</a>
+        <a class="why-link" href="#why">Почему мы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="head-call" href="tel:+79037914477" aria-label="Позвонить в «Подольск-Сервис» по номеру +7 (903) 791-44-77"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>+7 (903) 791-44-77</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="kicker">Автосервис <span aria-hidden="true">·</span> Подольск</p>
+          <h1 id="hero-title"><span class="line">Ремонт</span> <em>выхлопа</em></h1>
+          <p class="intro">В «Подольск-Сервис» ремонтируют двигатель, АКПП и тормозную систему, заправляют и ремонтируют автокондиционер.</p>
+          <p class="rating"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><strong>4,9</strong><span class="count">203 отзыва на Яндекс Картах</span></p>
+          <div class="actions">
+            <a class="button primary" href="tel:+79037914477" aria-label="Позвонить в «Подольск-Сервис» по номеру +7 (903) 791-44-77"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a>
+            <a class="button secondary" href="https://wa.me/79165904343" aria-label="Связаться с «Подольск-Сервис» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+            <a class="button secondary" href="https://viber.click/89165904343" aria-label="Связаться с «Подольск-Сервис» в Viber"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-viber"/></svg><span>Viber</span></a>
+          </div>
+          <p class="concept"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</span></p>
+        </div>
+        <figure class="art">
+          <div class="art-frame">
+            <svg viewBox="0 0 540 380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Металлический глушитель с изогнутыми патрубками и сварными швами" focusable="false">
+                <defs>
+                  <linearGradient id="ex-field" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#344c43"/><stop offset="48%" stop-color="#20382f"/><stop offset="100%" stop-color="#112a25"/></linearGradient>
+                  <linearGradient id="shell" x1="0" x2=".12" y1="0" y2="1"><stop offset="0%" stop-color="#506959"/><stop offset="12%" stop-color="#d3d7ab"/><stop offset="19%" stop-color="#f6e8b6"/><stop offset="36%" stop-color="#8e9b79"/><stop offset="52%" stop-color="#536b5a"/><stop offset="73%" stop-color="#314d43"/><stop offset="85%" stop-color="#79907a"/><stop offset="100%" stop-color="#374d42"/></linearGradient>
+                  <linearGradient id="end-cap" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#e3dbb1"/><stop offset="33%" stop-color="#b5b68f"/><stop offset="70%" stop-color="#677b69"/><stop offset="100%" stop-color="#3e5449"/></linearGradient>
+                  <pattern id="plate-dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".95" fill="#cadbbf" opacity=".26"/></pattern>
+                </defs>
+                <rect width="540" height="380" fill="url(#ex-field)"/>
+                <rect width="540" height="380" fill="url(#plate-dots)"/>
+                <g color="#c6d5aa"><path d="M22 40V22h18m460 0h18v18M22 340v18h18m460 0h18v-18" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/></g>
+                <circle cx="277" cy="190" r="141" fill="none" stroke="#718a72" opacity=".38"/>
+                <path d="M116 188h325M278 40v299" fill="none" stroke="#a3b29a" stroke-dasharray="4 9" opacity=".33"/>
+                <ellipse cx="273" cy="276" rx="159" ry="14" fill="#0b201a" opacity=".48"/>
+                <g transform="translate(268 190) rotate(-23)" stroke-linejoin="round" stroke-linecap="round">
+                  <path d="M-225 30h32q16 0 23-11l10-17q7-11 24-11h55m148 6h41q18 0 28-14l12-17q7-11 21-11h46" fill="none" stroke="#112c26" stroke-width="29"/>
+                  <path d="M-225 30h32q16 0 23-11l10-17q7-11 24-11h55m148 6h41q18 0 28-14l12-17q7-11 21-11h46" fill="none" stroke="#93a38a" stroke-width="23"/>
+                  <path d="M-224 24h30q14 0 20-10l11-17q9-13 25-13h56m148 7h41q16 0 24-11l13-18q10-14 25-14h44" fill="none" stroke="#e0dfba" stroke-width="4"/>
+                  <ellipse cx="225" cy="-45" rx="5.6" ry="12.2" fill="#233e34" stroke="#d0d5ac" stroke-width="2.2"/>
+                  <path d="M-99-55H74C103-55 124-29 124 1s-20 55-50 55H-99c-29 0-48-25-48-55s19-56 48-56Z" fill="url(#shell)" stroke="#d7d8b2" stroke-width="1.6"/>
+                  <path d="M-91-53c26 14 29 89 0 108m155-108c27 11 31 90 2 108" fill="none" stroke="#364f42" stroke-width="6"/>
+                  <path d="M-94-54c26 14 29 89 0 108M61-54c27 11 31 90 2 108" fill="none" stroke="#e3dfb3" stroke-width="2.7"/>
+                  <path d="M-77-35H55m-50 8h56M-75 38H65" stroke="#e4e6be" opacity=".56" stroke-width="2"/>
+                  <ellipse cx="85" cy="0" rx="38" ry="55" fill="url(#end-cap)" stroke="#e1dfb6" stroke-width="2.4"/>
+                  <ellipse cx="85" cy="0" rx="32" ry="48" fill="none" stroke="#556d5c" stroke-width="2.5"/>
+                  <ellipse cx="88" cy="-2" rx="13" ry="19" fill="#2f483d" stroke="#ced5af" stroke-width="2.8"/>
+                  <path d="M88-11h29m-28 15h31" stroke="#a2af94" stroke-width="6"/>
+                  <path d="M-42-55v-9q0-5 5-5h18v13m-9 112v9h22v-9" fill="none" stroke="#acbd94" stroke-width="4"/>
+                </g>
+            </svg>
+          </div>
+          <figcaption>Ремонт выхлопной системы</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 class="section-title" id="services-title">Услуги автосервиса</h2>
+        <ul class="service-list">
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Предрейсовый техосмотр</h3></li>
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-snow"/></svg></span><h3>Заправка и ремонт автокондиционера</h3></li>
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-exhaust"/></svg></span><h3>Ремонт выхлопной системы</h3></li>
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-disc"/></svg></span><h3>Ремонт тормозной системы</h3></li>
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bumper"/></svg></span><h3>Ремонт пластиковых бамперов</h3></li>
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg></span><h3>Ремонт АКПП</h3></li>
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-engine"/></svg></span><h3>Ремонт двигателя</h3></li>
+          <li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg></span><h3>Полное сервисное обслуживание</h3></li>
+        </ul>
+      </div>
+    </section>
+    <section class="proof" id="why" aria-labelledby="why-title">
+      <div class="wrap proof-grid">
+        <h2 id="why-title">Почему мы</h2>
+        <dl class="facts">
+            <div class="fact"><dt>Рейтинг на Яндекс Картах</dt><dd>4,9</dd></div>
+            <div class="fact"><dt>Отзывы на Яндекс Картах</dt><dd>203</dd></div>
+            <div class="fact"><dt>Часы работы · ежедневно</dt><dd class="time">10:00–21:00</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contact-grid">
+          <div>
+            <h2 id="contacts-title">Контакты</h2>
+            <a class="number" href="tel:+79037914477" aria-label="Позвонить в «Подольск-Сервис» по номеру +7 (903) 791-44-77">+7 (903) 791-44-77</a>
+            <div class="contact-actions">
+              <a class="button secondary" href="https://wa.me/79165904343" aria-label="Связаться с «Подольск-Сервис» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+              <a class="button secondary" href="https://viber.click/89165904343" aria-label="Связаться с «Подольск-Сервис» в Viber"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-viber"/></svg><span>Viber</span></a>
+            </div>
+          </div>
+          <div>
+            <dl class="details">
+              <div><dt>Адрес</dt><dd><address>Подольск, Домодедовское шоссе, 17, стр. 2</address></dd></div>
+              <div><dt>Часы работы</dt><dd class="hours-lines"><span>ежедневно, 10:00–21:00</span></dd></div>
+            </dl>
+            <a class="button secondary map-link" href="https://yandex.ru/maps/org/podolsk_service/1276644520/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-map"/></svg><span>Открыть на Яндекс Картах</span></a>
+          </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap foot-row"><span class="foot-name">Подольск-Сервис</span><small>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</small></div>
+    <div class="wrap foot-credit"><small>Концепт сделал Александр, веб-разработчик · <a href="https://mentalshinobi.github.io/">портфолио</a> · <a href="https://t.me/mental_sharaga">Telegram</a></small></div>
+  </footer>
+  <nav class="mobile-bar" aria-label="Связаться с «Подольск-Сервис»">
+    <a class="button primary" href="tel:+79037914477" aria-label="Позвонить в «Подольск-Сервис» по номеру +7 (903) 791-44-77"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a>
+    <a class="button secondary" href="https://wa.me/79165904343" aria-label="Связаться с «Подольск-Сервис» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+    <a class="button secondary" href="https://viber.click/89165904343" aria-label="Связаться с «Подольск-Сервис» в Viber"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-viber"/></svg><span>Viber</span></a>
+  </nav>
+</body>
+</html>
