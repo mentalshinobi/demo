@@ -95,6 +95,9 @@ figcaption::before { content: ""; width: 1.85rem; height: 1px; background: curre
 .foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 2rem; }
 .foot-name { font-family: var(--heading); font-weight: var(--brand-weight, 700); }
 .site-foot small { color: var(--secondary); font-size: .79rem; }
+.foot-credit { margin-top: .55rem; }
+.site-foot small a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+.site-foot small a:hover, .site-foot small a:focus-visible { color: var(--ink); }
 .mobile-bar { position: fixed; inset: auto 0 0; z-index: 5; border-top: 1px solid var(--edge); background: var(--paper); padding: .5rem max(.55rem, env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom, 0px)) max(.55rem, env(safe-area-inset-left)); display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: .38rem; }
 .mobile-bar .button { min-height: 44px; padding: .56rem .2rem; gap: .3rem; white-space: nowrap; font-size: .875rem; }
 @media (min-width: 36rem) {
@@ -194,7 +197,7 @@ figcaption { justify-content: center; }
           <p class="rating"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Рейтинг" focusable="false"><use href="#i-star"/></svg><strong>5,0</strong><span class="count">493 отзыва на Яндекс Картах</span></p>
           <div class="actions">
               <a class="button primary" href="tel:+79263310951" aria-label="Позвонить в «Локон» по номеру +7 (926) 331-09-51"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Телефон" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a>
-              <a class="button secondary" href="https://t.me/89263310951" aria-label="Написать в «Локон» в Telegram"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Telegram" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a>
+              <a class="button secondary" href="https://t.me/+79263310951" aria-label="Написать в «Локон» в Telegram"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Telegram" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a>
           </div>
           <p class="concept"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</span></p>
         </div>
@@ -254,24 +257,25 @@ figcaption { justify-content: center; }
         <div>
           <h2 id="contacts-title">Контакты</h2>
           <a class="number" href="tel:+79263310951" aria-label="Позвонить в «Локон» по номеру +7 (926) 331-09-51">+7 (926) 331-09-51</a>
-          <div class="contact-actions" aria-label="Мессенджеры"><a class="button secondary" href="https://t.me/89263310951" aria-label="Написать в «Локон» в Telegram"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Telegram" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a></div>
+          <div class="contact-actions" aria-label="Мессенджеры"><a class="button secondary" href="https://t.me/+79263310951" aria-label="Написать в «Локон» в Telegram"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Telegram" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a></div>
         </div>
         <div>
           <dl class="details">
             <div><dt>Адрес</dt><dd><address>Королёв, улица 50-летия ВЛКСМ, 6Е</address></dd></div>
             <div><dt>Часы работы</dt><dd>ежедневно 10:00–20:00</dd></div>
           </dl>
-          <a class="button secondary map-link" href="https://yandex.ru/maps/?text=%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2050-%D0%BB%D0%B5%D1%82%D0%B8%D1%8F%20%D0%92%D0%9B%D0%9A%D0%A1%D0%9C%2C%206%D0%95"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Карта" focusable="false"><use href="#i-map"/></svg><span>Открыть на Яндекс Картах</span></a>
+          <a class="button secondary map-link" href="https://yandex.ru/maps/org/lokon/1288697770/"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Карта" focusable="false"><use href="#i-map"/></svg><span>Открыть на Яндекс Картах</span></a>
         </div>
       </div>
     </section>
   </main>
   <footer class="site-foot">
     <div class="wrap foot-row"><span class="foot-name">Локон</span><small>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</small></div>
+    <div class="wrap foot-credit"><small>Концепт сделал Александр, веб-разработчик · <a href="https://mentalshinobi.github.io/">портфолио</a> · <a href="https://t.me/mental_sharaga">Telegram</a></small></div>
   </footer>
   <nav class="mobile-bar" aria-label="Связаться с «Локон»">
               <a class="button primary" href="tel:+79263310951" aria-label="Позвонить в «Локон» по номеру +7 (926) 331-09-51"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Телефон" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a>
-              <a class="button secondary" href="https://t.me/89263310951" aria-label="Написать в «Локон» в Telegram"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Telegram" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a>
+              <a class="button secondary" href="https://t.me/+79263310951" aria-label="Написать в «Локон» в Telegram"><svg class="ico" viewBox="0 0 24 24" role="img" aria-label="Telegram" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a>
   </nav>
 </body>
 </html>
