@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Boho Beauty Room — салон красоты, Мытищи | Визаж</title>
+  <meta name="description" content="Boho Beauty Room — салон красоты, Мытищи. Мытищи, Юбилейная улица, 3. Рейтинг 5,0, 290 отзывов на Яндекс Картах.">
+  <style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-block: 1.25rem 5.75rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+:root {
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mono: ui-monospace, Consolas, "Courier New", monospace;
+  --gutter: clamp(1rem, 4.5vw, 4rem);
+  --heading: var(--sans);
+  --round: .45rem;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--heading); }
+h2 { font-size: clamp(2rem, 2.8vw + 1.25rem, 3.75rem); line-height: 1.08; letter-spacing: -.042em; font-weight: var(--weight, 650); }
+address { font-style: normal; }
+.wrap { width: min(calc(100% - var(--gutter) - var(--gutter)), 78rem); margin-inline: auto; }
+.symbols { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+.ico { display: inline-block; flex: none; width: 1.18em; height: 1.18em; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.skip { position: fixed; top: .6rem; left: .65rem; z-index: 20; transform: translateY(-180%); padding: .6rem 1rem; color: var(--on-accent); background: var(--accent); }
+.skip:focus { transform: none; }
+.site-head { background: var(--paper); border-bottom: 1px solid var(--line); }
+.top { min-height: 3.9rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.identity { display: inline-flex; min-height: 44px; align-items: center; gap: .46rem; flex-shrink: 0; }
+.brand-mark { width: clamp(1.65rem, 3vw, 2.15rem); height: auto; color: var(--accent-ink); }
+.wordmark { font-family: var(--heading); font-size: clamp(1.12rem, 1.7vw, 1.7rem); font-weight: var(--brand-weight, 700); letter-spacing: -.05em; line-height: 1.1; }
+.head-nav { display: flex; gap: clamp(.65rem, 2.5vw, 2.15rem); align-items: center; }
+.head-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; font-weight: 550; color: var(--secondary); }
+.head-nav a:hover, .number:hover { color: var(--accent-ink); }
+.head-nav .why-link, .head-call { display: none; }
+.hero { position: relative; }
+.hero-layout { display: grid; align-items: center; gap: 1.65rem; padding-block: clamp(1.55rem, 4vw, 4rem); }
+.hero-copy, .art, .service, .contact-grid > *, .facts > * { min-width: 0; }
+.kicker { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; color: var(--accent-ink); font-size: .8rem; font-weight: 650; text-transform: uppercase; letter-spacing: .11em; }
+.kicker::before { content: ""; width: 1.9rem; height: 2px; background: currentColor; }
+h1 { margin-block: .85rem 1.05rem; font-size: var(--title-size, clamp(2.38rem, 3.48vw + 1.5rem, 4.85rem)); line-height: 1.01; letter-spacing: -.055em; font-weight: var(--weight, 700); }
+h1 .line, h1 em { display: block; }
+h1 em { font-style: var(--em-style, normal); color: var(--accent-ink); font-weight: inherit; }
+.intro { color: var(--secondary); max-width: 50ch; font-size: clamp(1rem, .45vw + .92rem, 1.2rem); line-height: 1.52; }
+.rating { display: flex; align-items: center; flex-wrap: wrap; gap: .46rem; margin-block: 1.08rem; font-size: .9rem; line-height: 1.45; }
+.rating .ico { width: 1.1rem; height: 1.1rem; color: var(--star, var(--accent-ink)); }
+.rating strong { font-family: var(--sans); font-size: 1.03rem; font-variant-numeric: tabular-nums; }
+.rating .count { padding-inline-start: .65rem; margin-left: .14rem; border-inline-start: 1px solid var(--edge); color: var(--secondary); }
+.actions, .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.button, .head-call { align-items: center; justify-content: center; gap: .45rem; min-height: 46px; border: 1px solid var(--edge); border-radius: var(--round); font-weight: 650; }
+.button { display: inline-flex; padding: .66rem clamp(.62rem, 1.45vw, 1.22rem); font-size: clamp(.875rem, .25vw + .82rem, 1rem); line-height: 1.18; text-align: center; }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.button.secondary, .head-call { background: var(--button-bg, transparent); color: var(--ink); }
+.button:hover, .head-call:hover { background: var(--hover); border-color: var(--accent-ink); color: var(--ink); }
+.button.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }
+.button:active { transform: translateY(1px); }
+.concept { display: inline-flex; align-items: flex-start; gap: .42rem; max-width: 31rem; margin-top: 1rem; padding: .42rem .61rem; border: 1px solid var(--line); border-radius: var(--badge-round, .35rem); background: var(--tag); color: var(--secondary); font-size: .78rem; line-height: 1.42; }
+.concept .ico { margin-top: .13rem; }
+.art { align-self: stretch; position: relative; display: flex; flex-direction: column; justify-content: center; }
+.art-frame { position: relative; isolation: isolate; overflow: hidden; height: clamp(13.5rem, 63vw, 22rem); background: var(--art-bg); }
+.art-frame > svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+figcaption { display: flex; align-items: center; gap: .65rem; margin-top: .67rem; font-size: .78rem; line-height: 1.35; color: var(--secondary); }
+figcaption::before { content: ""; width: 1.85rem; height: 1px; background: currentColor; }
+.services, .proof, .contact { padding-block: clamp(2.7rem, 5.3vw, 5rem); }
+.section-title { margin-bottom: clamp(1.2rem, 2.5vw, 2.2rem); }
+.service-list { display: grid; gap: .6rem; list-style: none; padding: 0; }
+.service { display: flex; align-items: center; gap: .85rem; min-height: 4.6rem; padding: 1rem; border: 1px solid var(--line); background: var(--surface); }
+.service-symbol { flex: 0 0 auto; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; color: var(--accent-ink); }
+.service-symbol .ico { width: 1.5rem; height: 1.5rem; }
+.service h3 { font-size: 1.05rem; line-height: 1.28; letter-spacing: -.016em; font-weight: 600; }
+.proof { background: var(--tint); border-block: 1px solid var(--line); }
+.proof-grid { display: grid; gap: 1.3rem; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem .8rem; }
+.fact { display: flex; flex-direction: column-reverse; gap: .35rem; padding-top: .7rem; border-top: 1px solid var(--edge); justify-content: flex-end; }
+.fact:last-child { grid-column: 1 / -1; }
+.fact dt, .details dt { color: var(--secondary); font-size: .88rem; line-height: 1.4; }
+.fact dd { font-family: var(--heading); font-size: clamp(1.85rem, 2.4vw + .75rem, 3rem); line-height: 1.1; font-weight: var(--weight, 650); letter-spacing: -.045em; }
+.contact-grid { display: grid; gap: 1.6rem; }
+.number { display: inline-flex; align-items: center; min-height: 44px; margin-block: .5rem .7rem; font-variant-numeric: lining-nums; font-family: var(--heading); font-weight: var(--weight, 650); letter-spacing: -.045em; font-size: clamp(1.55rem, 2.1vw + .9rem, 2.9rem); }
+.details { display: grid; gap: .85rem; }
+.details dd { margin-top: .2rem; font-size: 1.05rem; }
+.map-link { margin-top: 1.05rem; }
+.site-foot { border-top: 1px solid var(--line); padding-block: 1.2rem calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 2rem; }
+.foot-name { font-family: var(--heading); font-weight: var(--brand-weight, 700); }
+.site-foot small { color: var(--secondary); font-size: .79rem; }
+.mobile-bar { position: fixed; inset: auto 0 0; z-index: 5; border-top: 1px solid var(--edge); background: var(--paper); padding: .5rem max(.55rem, env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom, 0px)) max(.55rem, env(safe-area-inset-left)); display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: .38rem; }
+.mobile-bar .button { min-height: 44px; padding: .56rem .2rem; gap: .3rem; white-space: nowrap; font-size: .875rem; }
+@media (min-width: 36rem) {
+  .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts { grid-template-columns: 1fr 1fr 1.2fr; }
+  .fact:last-child { grid-column: auto; }
+}
+@media (min-width: 48rem) {
+  html { scroll-padding-bottom: 1.25rem; }
+  .mobile-bar { display: none; }
+  .top { min-height: 4.7rem; }
+  .head-nav .why-link, .head-call { display: inline-flex; }
+  .head-call { font-size: .9rem; padding: .6rem .9rem; }
+  .hero-layout { grid-template-columns: 1.1fr 1fr; gap: clamp(1.4rem, 3.8vw, 4rem); }
+  .art-frame { height: auto; aspect-ratio: 1.24; }
+  .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; gap: 4rem; }
+  .site-foot { padding-block: 1.5rem; }
+}
+@media (min-width: 64rem) {
+  .service-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .service { align-items: flex-start; flex-direction: column; min-height: 8.5rem; gap: 1.1rem; padding: 1.25rem; }
+  .service h3 { font-size: 1.15rem; }
+  .proof-grid { grid-template-columns: .75fr 2fr; align-items: start; gap: 2.25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a { transition: background-color .16s ease, color .16s ease, border-color .16s ease; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 27rem) {
+  .actions:has(> :nth-child(3)) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .33rem; }
+  .actions:has(> :nth-child(3)) .button { padding-inline: .19rem; gap: .28rem; font-size: .875rem; }
+}
+
+.identity { flex-shrink: 1; min-width: 0; }
+.brand-mark { flex: none; }
+.head-nav { flex: none; }
+.number, .head-call, .phone-list a { white-space: nowrap; }
+.actions:has(> :nth-child(3)) .button, .mobile-bar .button { min-width: 0; }
+.art-frame { height: auto; aspect-ratio: 27 / 19; }
+.art-frame > svg { width: 100%; height: 100%; display: block; }
+.fact dd.time { font-family: var(--sans); font-size: clamp(1.3rem, 2.2vw, 2.15rem); letter-spacing: -.038em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fact dd.schedule { display: grid; gap: .26rem; font-size: clamp(1.02rem, 1.45vw, 1.45rem); letter-spacing: -.025em; }
+.schedule span { display: flex; align-items: baseline; gap: .48rem; }
+.schedule b { width: 3.1em; color: var(--secondary); font: 550 .84rem/1.35 var(--sans); }
+.facts:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.facts:has(> :nth-child(2):last-child) .fact { grid-column: auto; }
+.contact-actions { margin-top: .45rem; }
+.phone-list { list-style: none; padding: 0; margin: -.25rem 0 .45rem; }
+.phone-list a, .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+.phone-list a { font: 600 clamp(1.05rem, 1.5vw, 1.35rem)/1.3 var(--sans); font-variant-numeric: tabular-nums; }
+.text-link, .phone-list a { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin-top: .35rem; }
+.contact-links a { color: var(--accent-ink); font-size: .96rem; overflow-wrap: anywhere; }
+.contact-links a:hover, .phone-list a:hover { color: var(--ink); }
+.hours-lines span { display: block; }
+.foot-row { flex-direction: column; align-items: flex-start; gap: .36rem; }
+.foot-credit { margin-top: .35rem; }
+.foot-credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.foot-credit a:hover { color: var(--ink); }
+@media (min-width: 48rem) {
+  .hero-layout { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); }
+  .foot-row { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 1.6rem; }
+  .foot-row small, .foot-credit { text-align: right; }
+}
+@media (max-width: 24rem) {
+  .top { gap: .4rem; }
+  .head-nav { gap: .55rem; }
+  .head-nav a { font-size: .82rem; }
+  .brand-mark { width: 1.4rem; }
+  .wordmark { font-size: 1.04rem; }
+}
+
+:root {
+  color-scheme: light;
+  --paper: #f4fae3; --ink: #444128; --secondary: #706f4a; --line: #d3ddaf; --edge: #acb181;
+  --surface: #faffeb; --tint: #e9f0ce; --tag: #eff5d8; --accent: #898233; --accent-hover: #6e6626;
+  --accent-ink: #8a8230; --on-accent: #fbffea; --focus: #7d732c; --hover: #e8edca;
+  --art-bg: #dee9aa;
+  --heading: var(--serif); --round: .48rem; --em-style: italic; --weight: 400; --brand-weight: 500; --title-size: clamp(2.8rem, 4.8vw + 1rem, 5.75rem);
+}
+
+.hero { background: linear-gradient(115deg, var(--paper) 45%, #e8f0c8); }
+.brand-mark { width: 2.05rem; }
+.kicker { text-transform: none; font-size: .9rem; letter-spacing: .045em; }
+.kicker::before { width: 2.1rem; height: 1px; }
+.art-frame { border: 1px solid #b4b974; border-radius: 7rem 7rem .18rem .18rem; }
+figcaption { justify-content: center; font: italic .94rem/1.35 var(--serif); }
+.service { border: 0; border-bottom: 1px solid var(--line); background: transparent; }
+.service h3 { font-weight: 500; font-size: 1.18rem; }
+.service-symbol { color: var(--accent-ink); background: #ebf2d1; border-radius: 48% 52% 42% 58%; }
+@media (min-width: 48rem) {
+  .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
+  .service { flex-direction: row; align-items: center; min-height: 4.6rem; padding: .6rem 0; }
+}
+  </style>
+</head>
+
+<body>
+  <svg class="symbols" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7 3 2.4 4.8-2.1 2.1c1.4 3 3.8 5.4 6.8 6.8l2.1-2.1L21 17l-.8 3.1c-.2.9-1 1.4-1.9 1.3C10 20.6 3.4 14 2.6 5.7c-.1-.9.4-1.7 1.3-1.9z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path d="m3 21 1.5-5a8.6 8.6 0 1 1 3.5 3.5z"/><path d="M9 7.7c-.8.1-1.4.8-1.2 1.8.6 3.3 3.2 6 6.5 6.8.9.2 1.6-.4 1.8-1.2l.1-.6-2.1-1-1 1c-1.6-.8-2.5-1.7-3.3-3.3l.8-.9-1-2.4z"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="m2.8 6.2 6-2.6 6.4 2.7 6-2.6v14.4l-6 2.6-6.4-2.7-6 2.6zM8.8 3.6V18m6.4-11.7v14.4"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 1.5 3.1 6.3 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1z"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.7"/><path d="M12 11v5m0-8.5v.1"/></symbol>
+      <symbol id="i-device" viewBox="0 0 24 24"><path d="m7.4 11.8 6-6 4.8 4.8-6 6zM6.2 12.9l1.3-1.2 4.8 4.8-1.3 1.2zM13.5 5.8l1.8-1.8c.7-.7 1.9-.7 2.6 0l2.2 2.2c.7.7.7 1.9 0 2.6l-1.9 1.8M3.6 16l2.1-1m-.5 4.5 1.7-1.7m2 3.2 1.1-2.1"/></symbol>
+      <symbol id="i-makeup" viewBox="0 0 24 24"><path d="m9.6 13.3 2.4 1.6-4.9 6.5-1.5-1.1zM9.6 13.3c-.9-1.8-.8-4.1.5-5.9 2-2.7 5.5-4.3 8.6-4.2.4 2.8-.5 6.3-2.4 8.8-1.3 1.7-2.8 2.6-4.3 2.9zM13 11.4l3.8-5.7"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20.1 3.6C10.8 2.6 4.2 6 4.8 12.3c.5 4.9 5.5 6.8 9.4 4.1 4.2-2.9 4.9-7.3 5.9-12.8zM3.4 21c1.4-4 6.6-9.1 12-12.5"/></symbol>
+      <symbol id="i-face" viewBox="0 0 24 24"><path d="M6.3 7.6C6.5 4.1 9 2.8 12 2.8c3.5 0 6 2.3 6 6.1v3.8c0 4.2-2.9 7.9-6 8.6-3.5-.8-6-4.5-6-8.6m1.8-1.5 2.4.2m3.7 0 2.2-.2m-3.8 1.2-.7 2.4h1.1m-2 2.5c.8.5 1.8.5 2.7-.1"/></symbol>
+      <symbol id="i-lashes" viewBox="0 0 24 24"><path d="M3 10.4c5.8 6.2 12.1 6.2 18 0M5.4 12.5l-1.7 3.2m5.4-1.6-.7 3m5.5-2.6.7 2.6m3.3-4.5 1.8 2.9M4.6 6.9c3.4-2.7 9.2-3.5 14.9-.7"/></symbol>
+      <symbol id="i-swatch" viewBox="0 0 24 24"><rect x="3.3" y="3" width="6.1" height="17.7" rx="1.7"/><path d="m9.5 9.8 4.8-5.1 3.9 3.7-8.7 9.2m4.7-4.7h6.3v6.5h-12M3.4 8.1h5.9M3.4 12.3h5.9"/><circle cx="6.4" cy="17.9" r="0.7"/></symbol>
+      <symbol id="i-petals" viewBox="0 0 24 24"><path d="M12 19.2C6 18.5 3.4 14.3 3 9.6c4.1-.5 7 .9 9 4.3 2-3.4 5-4.8 9-4.3-.4 4.7-3 8.9-9 9.6zM7.7 9c.7-2.1 2.2-4.2 4.3-6.1 2.1 1.9 3.6 4 4.3 6.1"/></symbol>
+      <symbol id="i-brow" viewBox="0 0 24 24"><path d="M2.7 12.4c3-4.8 9.6-7.4 14.2-5.8 1.9.7 3.4 2 4.5 3.4-4.6-1.6-8.5-.9-12.7 2l-4.4 2.9zM5.8 18c3.2-2.5 7.5-4.4 11.7-3.5"/></symbol>
+    <symbol id="i-viber" viewBox="0 0 24 24"><path d="M7.5 3.8q4.7-1.6 9.5.1c2.6.9 3.8 3.2 3.8 7.3 0 3.8-1.3 6.4-4.3 7.3-2.2.6-4.4.7-6.1.5l-3.8 3 .3-4C4.5 16.9 3.3 15 3.3 11.1c0-3.6 1.4-6.3 4.2-7.3Z"/><path d="m8.2 8.3 1.4-.7 1.3 2-1 .9q1.1 2.4 3.6 3.5l1-1 1.9 1.3-.6 1.4q-.6.7-1.5.4-4.6-1.4-6.4-6-.4-1.1.3-1.8Zm5-1.5q3 .3 3.3 3.6"/></symbol><symbol id="i-tg" viewBox="0 0 24 24"><path d="m2.8 10.1 17.7-6.7-3.1 16.9-5.8-4.5-2.9 2.7.3-5.1zM9 13.4l7.9-6.3-5.3 8.7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.2 18 20 6"/></symbol></defs>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-head">
+    <div class="wrap top">
+      <a class="identity" href="#start" aria-label="Boho Beauty Room, к началу страницы">
+        <svg class="brand-mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 20Q16 3 33 16 19 29 3 20Zm2-6 2 2m4-8 2 4m5-7 1 5m6-4-1 5"/><circle cx="18" cy="16.5" r="3.3"/></svg>
+        <span class="wordmark">Boho Beauty Room</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a class="why-link" href="#why">Почему мы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="head-call" href="tel:+79037860880" aria-label="Позвонить в «Boho Beauty Room» по номеру +7 (903) 786-08-80"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>+7 (903) 786-08-80</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="kicker">Салон красоты <span aria-hidden="true">·</span> Мытищи</p>
+          <h1 id="hero-title">Визаж</h1>
+          <p class="intro">Anti-age процедуры, уход за лицом и окрашивание бровей/ресниц в салоне «Boho Beauty Room».</p>
+          <p class="rating"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><strong>5,0</strong><span class="count">290 отзывов на Яндекс Картах</span></p>
+          <div class="actions"><a class="button primary" href="tel:+79037860880" aria-label="Связаться с «Boho Beauty Room» в Позвонить"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a><a class="button secondary" href="https://wa.me/79037860880" aria-label="Связаться с «Boho Beauty Room» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a></div>
+          <p class="concept"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</span></p>
+        </div>
+        <figure class="art">
+          <div class="art-frame">
+            <svg viewBox="0 0 540 380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Рисунок глаза с тонко прорисованными ресницами и дугой брови в терракотовой палитре" focusable="false">
+                <defs>
+                  <linearGradient id="terra-field" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#e4efb9"/><stop offset="52%" stop-color="#dce28e"/><stop offset="100%" stop-color="#c6c172"/></linearGradient>
+                  <linearGradient id="iris" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#86843c"/><stop offset="35%" stop-color="#adba57"/><stop offset="75%" stop-color="#787b38"/><stop offset="100%" stop-color="#515030"/></linearGradient>
+                  <clipPath id="eye-opening"><path d="M108 221q121-133 300-30-109 109-300 30Z"/></clipPath>
+                </defs>
+                <rect width="540" height="380" fill="url(#terra-field)"/>
+                <path d="M36 380V205a213 213 0 0 1 426 0v175" fill="#e7f3bd" opacity=".73"/>
+                <path d="M55 380V206a192 192 0 0 1 384 0v174" fill="none" stroke="#aea85a" stroke-width="1.3"/>
+                <path d="M341-16q83 67 109 132t99 105v-238" fill="#d1cc77" opacity=".72"/>
+                <g fill="none" stroke="#b7b564" opacity=".65"><path d="M81 264q139 86 301-9m-265 23q121 55 216 12"/><path d="M141 169q97-87 217-39"/></g>
+                <path d="M104 162q66-65 129-74 70-12 150 20-67-11-133 7-80 22-146 47Z" fill="#7c7639"/>
+                <path d="m118.0 148.0q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m130.7 142.1q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m143.4 136.4q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m156.1 131.0q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m168.8 125.9q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m181.5 121.3q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m194.2 117.3q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m206.9 114.1q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m219.6 111.6q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m232.3 109.9q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m245.0 109.1q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m257.7 109.2q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m270.4 110.1q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m283.1 111.9q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m295.8 114.6q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/><path d="m308.5 117.9q7-11 18-16" fill="none" stroke="#d8d884" stroke-width="1.4" opacity=".82"/>
+                <path d="M108 221q121-133 300-30-109 109-300 30Z" fill="#f4ffd6" stroke="#716f38" stroke-width="3.5"/>
+                <g clip-path="url(#eye-opening)">
+                  <circle cx="263" cy="198" r="47" fill="url(#iris)" stroke="#4d4a2d" stroke-width="3"/>
+                  <path d="m264 157 1 8" transform="rotate(0 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(10 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(20 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(30 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(40 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(50 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(60 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(70 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(80 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(90 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(100 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(110 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(120 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(130 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(140 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(150 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(160 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(170 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(180 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(190 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(200 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(210 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(220 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(230 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(240 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(250 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(260 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(270 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(280 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(290 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(300 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(310 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(320 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(330 263 198)" stroke="#cfdd79" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(340 263 198)" stroke="#5d5b32" stroke-width="1.4"/><path d="m264 157 1 8" transform="rotate(350 263 198)" stroke="#cfdd79" stroke-width="1.4"/>
+                  <circle cx="263" cy="198" r="21" fill="#44412c"/><circle cx="249" cy="182" r="8" fill="#f2ffd6"/><circle cx="277" cy="207" r="3" fill="#d4e995"/>
+                </g>
+                <path d="M95 228q124-150 313-37l16 2-19 6q-170-98-291 25Z" fill="#56512f"/>
+                <g stroke="#56512f" fill="none" stroke-linecap="round" stroke-width="3">
+                  <path d="M118 207q-12-2-21-10m37-7q-14-4-22-17m41 4q-16-6-21-19m41 8q-15-9-18-24m42 15q-16-10-17-26m42 21q-12-11-12-28m36 27q-10-13-7-29m34 30q-7-12-2-27m29 31q-4-11 2-23m23 29q2-9 10-14"/>
+                  <path d="M350 224q5 7 11 9m-29-1q4 8 10 11m-32-3q1 8 7 11m-31-7q0 7 3 12" stroke-width="1.7"/>
+                </g>
+                <path d="M131 236q60 45 136 35" fill="none" stroke="#98984d" stroke-width="1.6"/>
+            </svg>
+          </div>
+          <figcaption>Наращивание ресниц</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 class="section-title" id="services-title">Услуги салона</h2>
+        <ul class="service-list"><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-makeup"/></svg></span><h3>Визаж</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-face"/></svg></span><h3>Anti-age процедуры</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-face"/></svg></span><h3>Уход за лицом</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-lashes"/></svg></span><h3>Окрашивание бровей/ресниц</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Татуаж</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-face"/></svg></span><h3>Пилинг</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-leaf"/></svg></span><h3>Уход за телом</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-brow"/></svg></span><h3>Коррекция бровей</h3></li></ul>
+      </div>
+    </section>
+    <section class="services" id="prices" aria-labelledby="prices-title"><div class="wrap"><h2 class="section-title" id="prices-title">Цены из карточки</h2><ul class="service-list"><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Цена женской стрижки — 2500–4000 ₽</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Цена мужской стрижки — 1800–3000 ₽</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-petals"/></svg></span><h3>Классический женский маникюр с покрытием — от 2900 ₽</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-petals"/></svg></span><h3>Комбинированный маникюр — 2500–3900 ₽</h3></li></ul></div></section>
+    <section class="proof" id="why" aria-labelledby="why-title">
+      <div class="wrap proof-grid">
+        <h2 id="why-title">Почему мы</h2>
+        <dl class="facts">
+            <div class="fact"><dt>Рейтинг на Яндекс Картах</dt><dd>5,0</dd></div>
+            <div class="fact"><dt>Отзывы на Яндекс Картах</dt><dd>290</dd></div>
+            <div class="fact"><dt>Часы работы · ежедневно</dt><dd class="time">10:00–21:00</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contact-grid">
+          <div>
+            <h2 id="contacts-title">Контакты</h2>
+            <a class="number" href="tel:+79037860880" aria-label="Позвонить в «Boho Beauty Room» по номеру +7 (903) 786-08-80">+7 (903) 786-08-80</a>
+            
+            <div class="contact-actions"><a class="button secondary" href="https://wa.me/79037860880" aria-label="Связаться с «Boho Beauty Room» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a><a class="button secondary" href="https://t.me/+hZUyIdm9evU5OWZi" aria-label="Связаться с «Boho Beauty Room» в Telegram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a><a class="button secondary" href="https://viber.click/79037860880" aria-label="Связаться с «Boho Beauty Room» в Viber"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-viber"/></svg><span>Viber</span></a></div>
+            <div class="contact-links"><a class="text-link" href="https://vk.ru/bohobeautyroom">ВКонтакте</a></div>
+          </div>
+          <div>
+            <dl class="details">
+              <div><dt>Адрес</dt><dd><address>Мытищи, Юбилейная улица, 3</address></dd></div>
+              <div><dt>Часы работы</dt><dd class="hours-lines"><span>ежедневно, 10:00–21:00</span></dd></div>
+            </dl>
+            <a class="button secondary map-link" href="https://yandex.ru/maps/org/boho_beauty_room/134585805562/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-map"/></svg><span>Открыть на Яндекс Картах</span></a>
+          </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap foot-row"><span class="foot-name">Boho Beauty Room</span><small>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</small></div>
+    <div class="wrap foot-credit"><small>Концепт сделал Александр, веб-разработчик · <a href="https://mentalshinobi.github.io/">портфолио</a> · <a href="https://t.me/mental_sharaga">Telegram</a></small></div>
+  </footer>
+  <nav class="mobile-bar" aria-label="Связаться с «Boho Beauty Room»">
+    <a class="button primary" href="tel:+79037860880" aria-label="Связаться с «Boho Beauty Room» в Позвонить"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a><a class="button secondary" href="https://wa.me/79037860880" aria-label="Связаться с «Boho Beauty Room» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a><a class="button secondary" href="https://t.me/+hZUyIdm9evU5OWZi" aria-label="Связаться с «Boho Beauty Room» в Telegram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-tg"/></svg><span>Telegram</span></a>
+  </nav>
+</body>
+</html>
