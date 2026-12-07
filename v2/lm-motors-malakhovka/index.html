@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Лм-моторс — автосервис, Малаховка | Ремонт АКПП</title>
+  <meta name="description" content="Лм-моторс — автосервис, Малаховка. городской округ Люберцы, посёлок городского типа Малаховка, Комсомольская улица, 13А. Рейтинг 5,0, 244 отзыва на Яндекс Картах.">
+  <style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-block: 1.25rem 5.75rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+:root {
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mono: ui-monospace, Consolas, "Courier New", monospace;
+  --gutter: clamp(1rem, 4.5vw, 4rem);
+  --heading: var(--sans);
+  --round: .45rem;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--heading); }
+h2 { font-size: clamp(2rem, 2.8vw + 1.25rem, 3.75rem); line-height: 1.08; letter-spacing: -.042em; font-weight: var(--weight, 650); }
+address { font-style: normal; }
+.wrap { width: min(calc(100% - var(--gutter) - var(--gutter)), 78rem); margin-inline: auto; }
+.symbols { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+.ico { display: inline-block; flex: none; width: 1.18em; height: 1.18em; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.skip { position: fixed; top: .6rem; left: .65rem; z-index: 20; transform: translateY(-180%); padding: .6rem 1rem; color: var(--on-accent); background: var(--accent); }
+.skip:focus { transform: none; }
+.site-head { background: var(--paper); border-bottom: 1px solid var(--line); }
+.top { min-height: 3.9rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.identity { display: inline-flex; min-height: 44px; align-items: center; gap: .46rem; flex-shrink: 0; }
+.brand-mark { width: clamp(1.65rem, 3vw, 2.15rem); height: auto; color: var(--accent-ink); }
+.wordmark { font-family: var(--heading); font-size: clamp(1.12rem, 1.7vw, 1.7rem); font-weight: var(--brand-weight, 700); letter-spacing: -.05em; line-height: 1.1; }
+.head-nav { display: flex; gap: clamp(.65rem, 2.5vw, 2.15rem); align-items: center; }
+.head-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; font-weight: 550; color: var(--secondary); }
+.head-nav a:hover, .number:hover { color: var(--accent-ink); }
+.head-nav .why-link, .head-call { display: none; }
+.hero { position: relative; }
+.hero-layout { display: grid; align-items: center; gap: 1.65rem; padding-block: clamp(1.55rem, 4vw, 4rem); }
+.hero-copy, .art, .service, .contact-grid > *, .facts > * { min-width: 0; }
+.kicker { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; color: var(--accent-ink); font-size: .8rem; font-weight: 650; text-transform: uppercase; letter-spacing: .11em; }
+.kicker::before { content: ""; width: 1.9rem; height: 2px; background: currentColor; }
+h1 { margin-block: .85rem 1.05rem; font-size: var(--title-size, clamp(2.38rem, 3.48vw + 1.5rem, 4.85rem)); line-height: 1.01; letter-spacing: -.055em; font-weight: var(--weight, 700); }
+h1 .line, h1 em { display: block; }
+h1 em { font-style: var(--em-style, normal); color: var(--accent-ink); font-weight: inherit; }
+.intro { color: var(--secondary); max-width: 50ch; font-size: clamp(1rem, .45vw + .92rem, 1.2rem); line-height: 1.52; }
+.rating { display: flex; align-items: center; flex-wrap: wrap; gap: .46rem; margin-block: 1.08rem; font-size: .9rem; line-height: 1.45; }
+.rating .ico { width: 1.1rem; height: 1.1rem; color: var(--star, var(--accent-ink)); }
+.rating strong { font-family: var(--sans); font-size: 1.03rem; font-variant-numeric: tabular-nums; }
+.rating .count { padding-inline-start: .65rem; margin-left: .14rem; border-inline-start: 1px solid var(--edge); color: var(--secondary); }
+.actions, .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.button, .head-call { align-items: center; justify-content: center; gap: .45rem; min-height: 46px; border: 1px solid var(--edge); border-radius: var(--round); font-weight: 650; }
+.button { display: inline-flex; padding: .66rem clamp(.62rem, 1.45vw, 1.22rem); font-size: clamp(.875rem, .25vw + .82rem, 1rem); line-height: 1.18; text-align: center; }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.button.secondary, .head-call { background: var(--button-bg, transparent); color: var(--ink); }
+.button:hover, .head-call:hover { background: var(--hover); border-color: var(--accent-ink); color: var(--ink); }
+.button.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }
+.button:active { transform: translateY(1px); }
+.concept { display: inline-flex; align-items: flex-start; gap: .42rem; max-width: 31rem; margin-top: 1rem; padding: .42rem .61rem; border: 1px solid var(--line); border-radius: var(--badge-round, .35rem); background: var(--tag); color: var(--secondary); font-size: .78rem; line-height: 1.42; }
+.concept .ico { margin-top: .13rem; }
+.art { align-self: stretch; position: relative; display: flex; flex-direction: column; justify-content: center; }
+.art-frame { position: relative; isolation: isolate; overflow: hidden; height: clamp(13.5rem, 63vw, 22rem); background: var(--art-bg); }
+.art-frame > svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+figcaption { display: flex; align-items: center; gap: .65rem; margin-top: .67rem; font-size: .78rem; line-height: 1.35; color: var(--secondary); }
+figcaption::before { content: ""; width: 1.85rem; height: 1px; background: currentColor; }
+.services, .proof, .contact { padding-block: clamp(2.7rem, 5.3vw, 5rem); }
+.section-title { margin-bottom: clamp(1.2rem, 2.5vw, 2.2rem); }
+.service-list { display: grid; gap: .6rem; list-style: none; padding: 0; }
+.service { display: flex; align-items: center; gap: .85rem; min-height: 4.6rem; padding: 1rem; border: 1px solid var(--line); background: var(--surface); }
+.service-symbol { flex: 0 0 auto; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; color: var(--accent-ink); }
+.service-symbol .ico { width: 1.5rem; height: 1.5rem; }
+.service h3 { font-size: 1.05rem; line-height: 1.28; letter-spacing: -.016em; font-weight: 600; }
+.proof { background: var(--tint); border-block: 1px solid var(--line); }
+.proof-grid { display: grid; gap: 1.3rem; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem .8rem; }
+.fact { display: flex; flex-direction: column-reverse; gap: .35rem; padding-top: .7rem; border-top: 1px solid var(--edge); justify-content: flex-end; }
+.fact:last-child { grid-column: 1 / -1; }
+.fact dt, .details dt { color: var(--secondary); font-size: .88rem; line-height: 1.4; }
+.fact dd { font-family: var(--heading); font-size: clamp(1.85rem, 2.4vw + .75rem, 3rem); line-height: 1.1; font-weight: var(--weight, 650); letter-spacing: -.045em; }
+.contact-grid { display: grid; gap: 1.6rem; }
+.number { display: inline-flex; align-items: center; min-height: 44px; margin-block: .5rem .7rem; font-variant-numeric: lining-nums; font-family: var(--heading); font-weight: var(--weight, 650); letter-spacing: -.045em; font-size: clamp(1.55rem, 2.1vw + .9rem, 2.9rem); }
+.details { display: grid; gap: .85rem; }
+.details dd { margin-top: .2rem; font-size: 1.05rem; }
+.map-link { margin-top: 1.05rem; }
+.site-foot { border-top: 1px solid var(--line); padding-block: 1.2rem calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 2rem; }
+.foot-name { font-family: var(--heading); font-weight: var(--brand-weight, 700); }
+.site-foot small { color: var(--secondary); font-size: .79rem; }
+.mobile-bar { position: fixed; inset: auto 0 0; z-index: 5; border-top: 1px solid var(--edge); background: var(--paper); padding: .5rem max(.55rem, env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom, 0px)) max(.55rem, env(safe-area-inset-left)); display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: .38rem; }
+.mobile-bar .button { min-height: 44px; padding: .56rem .2rem; gap: .3rem; white-space: nowrap; font-size: .875rem; }
+@media (min-width: 36rem) {
+  .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts { grid-template-columns: 1fr 1fr 1.2fr; }
+  .fact:last-child { grid-column: auto; }
+}
+@media (min-width: 48rem) {
+  html { scroll-padding-bottom: 1.25rem; }
+  .mobile-bar { display: none; }
+  .top { min-height: 4.7rem; }
+  .head-nav .why-link, .head-call { display: inline-flex; }
+  .head-call { font-size: .9rem; padding: .6rem .9rem; }
+  .hero-layout { grid-template-columns: 1.1fr 1fr; gap: clamp(1.4rem, 3.8vw, 4rem); }
+  .art-frame { height: auto; aspect-ratio: 1.24; }
+  .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; gap: 4rem; }
+  .site-foot { padding-block: 1.5rem; }
+}
+@media (min-width: 64rem) {
+  .service-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .service { align-items: flex-start; flex-direction: column; min-height: 8.5rem; gap: 1.1rem; padding: 1.25rem; }
+  .service h3 { font-size: 1.15rem; }
+  .proof-grid { grid-template-columns: .75fr 2fr; align-items: start; gap: 2.25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a { transition: background-color .16s ease, color .16s ease, border-color .16s ease; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 27rem) {
+  .actions:has(> :nth-child(3)) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .33rem; }
+  .actions:has(> :nth-child(3)) .button { padding-inline: .19rem; gap: .28rem; font-size: .875rem; }
+}
+
+.identity { flex-shrink: 1; min-width: 0; }
+.brand-mark { flex: none; }
+.head-nav { flex: none; }
+.number, .head-call, .phone-list a { white-space: nowrap; }
+.actions:has(> :nth-child(3)) .button, .mobile-bar .button { min-width: 0; }
+.art-frame { height: auto; aspect-ratio: 27 / 19; }
+.art-frame > svg { width: 100%; height: 100%; display: block; }
+.fact dd.time { font-family: var(--sans); font-size: clamp(1.3rem, 2.2vw, 2.15rem); letter-spacing: -.038em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fact dd.schedule { display: grid; gap: .26rem; font-size: clamp(1.02rem, 1.45vw, 1.45rem); letter-spacing: -.025em; }
+.schedule span { display: flex; align-items: baseline; gap: .48rem; }
+.schedule b { width: 3.1em; color: var(--secondary); font: 550 .84rem/1.35 var(--sans); }
+.facts:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.facts:has(> :nth-child(2):last-child) .fact { grid-column: auto; }
+.contact-actions { margin-top: .45rem; }
+.phone-list { list-style: none; padding: 0; margin: -.25rem 0 .45rem; }
+.phone-list a, .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+.phone-list a { font: 600 clamp(1.05rem, 1.5vw, 1.35rem)/1.3 var(--sans); font-variant-numeric: tabular-nums; }
+.text-link, .phone-list a { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin-top: .35rem; }
+.contact-links a { color: var(--accent-ink); font-size: .96rem; overflow-wrap: anywhere; }
+.contact-links a:hover, .phone-list a:hover { color: var(--ink); }
+.hours-lines span { display: block; }
+.foot-row { flex-direction: column; align-items: flex-start; gap: .36rem; }
+.foot-credit { margin-top: .35rem; }
+.foot-credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.foot-credit a:hover { color: var(--ink); }
+@media (min-width: 48rem) {
+  .hero-layout { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); }
+  .foot-row { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 1.6rem; }
+  .foot-row small, .foot-credit { text-align: right; }
+}
+@media (max-width: 24rem) {
+  .top { gap: .4rem; }
+  .head-nav { gap: .55rem; }
+  .head-nav a { font-size: .82rem; }
+  .brand-mark { width: 1.4rem; }
+  .wordmark { font-size: 1.04rem; }
+}
+
+:root {
+  color-scheme: dark;
+  --paper: #11242b; --ink: #f1f4f3; --secondary: #b9d4d8; --line: #345962; --edge: #68969b;
+  --surface: #18363e; --tint: #1b3e49; --tag: #1e3b45; --accent: #9ceede; --accent-hover: #b9f6e7;
+  --accent-ink: #acefdf; --on-accent: #103331; --focus: #e0fcf5; --hover: #295058;
+  --art-bg: #1e4855;
+  --round: .22rem; --weight: 750; --brand-weight: 760; --title-size: clamp(2.7rem, 5.1vw + .7rem, 6rem);
+}
+
+.hero { background: linear-gradient(148deg, #16353f, var(--paper) 69%); border-bottom: 1px solid var(--line); }
+h1, .wordmark { font-style: italic; }
+.wordmark { letter-spacing: -.065em; }
+.kicker, figcaption, .fact dt { font-family: var(--mono); }
+.kicker::before { width: 1.6rem; height: .45rem; border-block: 1px solid; background: transparent; transform: skewX(-30deg); }
+.art-frame { border: 1px solid #558995; border-bottom: .28rem solid #80dccc; }
+.service { background: linear-gradient(140deg, #20424b, var(--surface)); }
+.service-symbol { border-left: 2px solid var(--accent); }
+.proof { background: linear-gradient(100deg, #1d4550, var(--tint)); }
+  </style>
+</head>
+
+<body>
+  <svg class="symbols" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7 3 2.4 4.8-2.1 2.1c1.4 3 3.8 5.4 6.8 6.8l2.1-2.1L21 17l-.8 3.1c-.2.9-1 1.4-1.9 1.3C10 20.6 3.4 14 2.6 5.7c-.1-.9.4-1.7 1.3-1.9z"/></symbol>
+      <symbol id="i-tg" viewBox="0 0 24 24"><path d="m2.8 10.1 17.7-6.7-3.1 16.9-5.8-4.5-2.9 2.7.3-5.1zM9 13.4l7.9-6.3-5.3 8.7"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="m2.8 6.2 6-2.6 6.4 2.7 6-2.6v14.4l-6 2.6-6.4-2.7-6 2.6zM8.8 3.6V18m6.4-11.7v14.4"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 1.5 3.1 6.3 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1z"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.7"/><path d="M12 11v5m0-8.5v.1"/></symbol>
+      <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2.4v19.2M3.7 7.2l16.6 9.6M3.7 16.8l16.6-9.6M9.6 4.2 12 6.6l2.4-2.4m-4.8 15.6 2.4-2.4 2.4 2.4M4.6 10l3.2-.8-.8-3.1m13.3 7.8-3.2.9.8 3.1M7 17.9l.8-3.1-3.2-.9m13.3-7.8-.8 3.1 3.2.8"/></symbol>
+      <symbol id="i-exhaust" viewBox="0 0 24 24"><path d="M2 16h4l2.8-2.8m6.4-3.5L18 7h4M6.9 13l4.4-5.3a2 2 0 0 1 2.8-.3l2.6 2.2a2 2 0 0 1 .3 2.8l-4.4 5.3a2 2 0 0 1-2.8.3l-2.6-2.2a2 2 0 0 1-.3-2.8z"/></symbol>
+      <symbol id="i-disc" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8.4"/><circle cx="11" cy="13" r="3.4"/><path d="M12.4 4.5 14 2.7c4.3 1 6.9 3.9 7.3 8.1l-2.1 1.1M6.6 9.2l.9-.7m6.1 9.2.9-.6"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="5.5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="18.5" cy="5" r="2"/><circle cx="5.5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><path d="M5.5 7v10M12 7v10M18.5 7v5h-13"/></symbol>
+      <symbol id="i-engine" viewBox="0 0 24 24"><path d="M5 8.2h3L10.1 6h6l2.3 2.6h2.3v8.9h-3.4l-1.6 1.4H9l-3.9-3.4zm6-4.8h4.2M13 3.4V6M2.4 9.7v6.2m0-3.2H5m8.5-3.9-2.2 3.8h3.3l-2.2 3.8"/></symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.4 4a5.6 5.6 0 0 1 5.2-.1l-3.5 3.5 1 2.9 2.7.8 2.2-2.2a5.6 5.6 0 0 1-7.3 6.1l-6.8 6.6a2.1 2.1 0 0 1-3-3l6.6-6.6A5.6 5.6 0 0 1 14.4 4z"/></symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.6C9.7 6.3 5.1 10.7 5.1 14.1a6.9 6.9 0 1 0 13.8 0c0-3.4-4.5-7.8-6.9-11.5zM8.2 14.1a3.7 3.7 0 0 0 3.7 3.8"/></symbol>
+      <symbol id="i-sensor" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><path d="M9.5 8.2a5.6 5.6 0 0 1 0 7.6m3.6-10.5a9.7 9.7 0 0 1 0 13.4m3.7-16.2a13.6 13.6 0 0 1 0 19"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="m3 21 1.5-5a8.6 8.6 0 1 1 3.5 3.5z"/><path d="M9 7.7c-.8.1-1.4.8-1.2 1.8.6 3.3 3.2 6 6.5 6.8.9.2 1.6-.4 1.8-1.2l.1-.6-2.1-1-1 1c-1.6-.8-2.5-1.7-3.3-3.3l.8-.9-1-2.4z"/></symbol><symbol id="i-viber" viewBox="0 0 24 24"><path d="M7.5 3.8q4.7-1.6 9.5.1c2.6.9 3.8 3.2 3.8 7.3 0 3.8-1.3 6.4-4.3 7.3-2.2.6-4.4.7-6.1.5l-3.8 3 .3-4C4.5 16.9 3.3 15 3.3 11.1c0-3.6 1.4-6.3 4.2-7.3Z"/><path d="m8.2 8.3 1.4-.7 1.3 2-1 .9q1.1 2.4 3.6 3.5l1-1 1.9 1.3-.6 1.4q-.6.7-1.5.4-4.6-1.4-6.4-6-.4-1.1.3-1.8Zm5-1.5q3 .3 3.3 3.6"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.2 18 20 6"/></symbol></defs>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-head">
+    <div class="wrap top">
+      <a class="identity" href="#start" aria-label="Лм-моторс, к началу страницы">
+        <svg class="brand-mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M28 7H16Q6 8 5 19q-1 7 7 7h8m-7-11 5-4h13L19 24h11"/></svg>
+        <span class="wordmark">Лм-моторс</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a class="why-link" href="#why">Почему мы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="head-call" href="tel:+79165591227" aria-label="Позвонить в «Лм-моторс» по номеру +7 (916) 559-12-27"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>+7 (916) 559-12-27</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="kicker">Автосервис <span aria-hidden="true">·</span> Малаховка</p>
+          <h1 id="hero-title"><span class="line">Ремонт</span> <em>АКПП</em></h1>
+          <p class="intro">Заправка и ремонт автокондиционера, ремонт выхлопной системы и ремонт тормозной системы в автосервисе «Лм-моторс».</p>
+          <p class="rating"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><strong>5,0</strong><span class="count">244 отзыва на Яндекс Картах</span></p>
+          <div class="actions"><a class="button primary" href="tel:+79165591227" aria-label="Связаться с «Лм-моторс» в Позвонить"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a><a class="button secondary" href="https://wa.me/79153522211" aria-label="Связаться с «Лм-моторс» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a></div>
+          <p class="concept"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</span></p>
+        </div>
+        <figure class="art">
+          <div class="art-frame">
+            <svg viewBox="0 0 540 380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Планетарный редуктор в разборе с венцом и шестернями автоматической коробки передач" focusable="false">
+                <defs>
+                  <linearGradient id="box-field" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#142938"/><stop offset="55%" stop-color="#205264"/><stop offset="100%" stop-color="#306f86"/></linearGradient>
+                  <linearGradient id="gear-steel" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#e3f7f8"/><stop offset="26%" stop-color="#87d1ce"/><stop offset="50%" stop-color="#57929c"/><stop offset="71%" stop-color="#b1dcdc"/><stop offset="100%" stop-color="#6d9aa3"/></linearGradient>
+                  <linearGradient id="housing" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#9be0dc"/><stop offset="33%" stop-color="#5da2b1"/><stop offset="70%" stop-color="#336475"/><stop offset="100%" stop-color="#9dc4cb"/></linearGradient>
+                </defs>
+                <rect width="540" height="380" fill="url(#box-field)"/>
+                <g fill="none" stroke="#7cc0c8"><path d="m-20 311 424-251m-356 320L548 84m-277 296L553 214" opacity=".2"/><path d="m89 303 361-213" opacity=".62" stroke-dasharray="9 7"/></g>
+                <path d="M50 50h60m-60 8h23m405 265h-52m52 8h-18" stroke="#8bedde" opacity=".65"/>
+                <g transform="translate(337 141) rotate(-12) skewX(9) scale(1 .78)">
+                  <ellipse cy="12" rx="127" ry="127" fill="#153844"/>
+                  <path d="M0-129a129 129 0 1 1 0 258 129 129 0 1 1 0-258Z M-9.61 -97.53L-6.15 -97.81L-4.66 -107.90L2.97 -107.96L4.62 -97.89L9.61 -97.53L9.61 -97.53L13.05 -97.13L16.48 -106.74L23.97 -105.31L23.63 -95.11L28.45 -93.78L28.45 -93.78L31.74 -92.72L36.98 -101.47L44.06 -98.61L41.73 -88.67L46.20 -86.43L46.20 -86.43L49.22 -84.74L56.07 -92.31L62.45 -88.12L58.22 -78.83L62.17 -75.76L62.17 -75.76L64.81 -73.51L73.00 -79.59L78.44 -74.24L72.48 -65.96L75.76 -62.17L75.76 -62.17L77.90 -59.45L87.12 -63.82L91.41 -57.51L83.96 -50.55L86.43 -46.20L86.43 -46.20L88.01 -43.11L97.90 -45.60L100.88 -38.57L92.21 -33.20L93.78 -28.45L93.78 -28.45L94.73 -25.12L104.92 -25.62L106.46 -18.15L96.91 -14.57L97.53 -9.61L97.53 -9.61L97.81 -6.15L107.90 -4.66L107.96 2.97L97.89 4.62L97.53 9.61L97.53 9.61L97.13 13.05L106.74 16.48L105.31 23.97L95.11 23.63L93.78 28.45L93.78 28.45L92.72 31.74L101.47 36.98L98.61 44.06L88.67 41.73L86.43 46.20L86.43 46.20L84.74 49.22L92.31 56.07L88.12 62.45L78.83 58.22L75.76 62.17L75.76 62.17L73.51 64.81L79.59 73.00L74.24 78.44L65.96 72.48L62.17 75.76L62.17 75.76L59.45 77.90L63.82 87.12L57.51 91.41L50.55 83.96L46.20 86.43L46.20 86.43L43.11 88.01L45.60 97.90L38.57 100.88L33.20 92.21L28.45 93.78L28.45 93.78L25.12 94.73L25.62 104.92L18.15 106.46L14.57 96.91L9.61 97.53L9.61 97.53L6.15 97.81L4.66 107.90L-2.97 107.96L-4.62 97.89L-9.61 97.53L-9.61 97.53L-13.05 97.13L-16.48 106.74L-23.97 105.31L-23.63 95.11L-28.45 93.78L-28.45 93.78L-31.74 92.72L-36.98 101.47L-44.06 98.61L-41.73 88.67L-46.20 86.43L-46.20 86.43L-49.22 84.74L-56.07 92.31L-62.45 88.12L-58.22 78.83L-62.17 75.76L-62.17 75.76L-64.81 73.51L-73.00 79.59L-78.44 74.24L-72.48 65.96L-75.76 62.17L-75.76 62.17L-77.90 59.45L-87.12 63.82L-91.41 57.51L-83.96 50.55L-86.43 46.20L-86.43 46.20L-88.01 43.11L-97.90 45.60L-100.88 38.57L-92.21 33.20L-93.78 28.45L-93.78 28.45L-94.73 25.12L-104.92 25.62L-106.46 18.15L-96.91 14.57L-97.53 9.61L-97.53 9.61L-97.81 6.15L-107.90 4.66L-107.96 -2.97L-97.89 -4.62L-97.53 -9.61L-97.53 -9.61L-97.13 -13.05L-106.74 -16.48L-105.31 -23.97L-95.11 -23.63L-93.78 -28.45L-93.78 -28.45L-92.72 -31.74L-101.47 -36.98L-98.61 -44.06L-88.67 -41.73L-86.43 -46.20L-86.43 -46.20L-84.74 -49.22L-92.31 -56.07L-88.12 -62.45L-78.83 -58.22L-75.76 -62.17L-75.76 -62.17L-73.51 -64.81L-79.59 -73.00L-74.24 -78.44L-65.96 -72.48L-62.17 -75.76L-62.17 -75.76L-59.45 -77.90L-63.82 -87.12L-57.51 -91.41L-50.55 -83.96L-46.20 -86.43L-46.20 -86.43L-43.11 -88.01L-45.60 -97.90L-38.57 -100.88L-33.20 -92.21L-28.45 -93.78L-28.45 -93.78L-25.12 -94.73L-25.62 -104.92L-18.15 -106.46L-14.57 -96.91L-9.61 -97.53Z" fill="url(#housing)" stroke="#b3e6e6" stroke-width="1.7" fill-rule="evenodd"/>
+                  <circle r="118" fill="none" stroke="#d2eded" opacity=".68" stroke-width="1.3"/>
+                  <circle transform="rotate(0)" cy="-117" r="3.1" fill="#306773"/><circle transform="rotate(45)" cy="-117" r="3.1" fill="#306773"/><circle transform="rotate(90)" cy="-117" r="3.1" fill="#306773"/><circle transform="rotate(135)" cy="-117" r="3.1" fill="#306773"/><circle transform="rotate(180)" cy="-117" r="3.1" fill="#306773"/><circle transform="rotate(225)" cy="-117" r="3.1" fill="#306773"/><circle transform="rotate(270)" cy="-117" r="3.1" fill="#306773"/><circle transform="rotate(315)" cy="-117" r="3.1" fill="#306773"/>
+                </g>
+                <g transform="translate(211 229) rotate(-12) skewX(9) scale(1 .81)">
+                  <path d="M-13-101Q0-107 13-101l76 125q13 28-18 34l-143 1q-31-5-17-35Z" fill="#305e6e" stroke="#89bbc5" stroke-width="2.5"/>
+                  <g transform="translate(0 -62) rotate(12)"><path d="M-7.15 -29.01L-4.60 -29.52L-3.82 -35.80L2.43 -35.92L3.46 -29.68L7.15 -29.01L7.15 -29.01L9.64 -28.28L13.25 -33.47L18.85 -30.67L16.85 -24.67L19.81 -22.37L19.81 -22.37L21.68 -20.56L27.29 -23.48L30.94 -18.40L26.39 -14.01L27.94 -10.60L27.94 -10.60L28.75 -8.13L35.08 -8.11L35.95 -1.91L29.88 -0.14L29.66 3.60L29.66 3.60L29.24 6.17L34.83 9.12L32.72 15.01L26.52 13.76L24.59 16.97L24.59 16.97L23.02 19.05L26.60 24.26L22.00 28.50L17.09 24.51L13.89 26.46L13.89 26.46L11.53 27.56L12.28 33.84L6.23 35.46L3.74 29.64L0.00 29.88L0.00 29.88L-2.60 29.77L-4.86 35.67L-10.96 34.29L-10.46 27.99L-13.89 26.46L-13.89 26.46L-16.13 25.15L-20.88 29.33L-25.64 25.27L-22.27 19.92L-24.59 16.97L-24.59 16.97L-25.97 14.77L-32.12 16.27L-34.45 10.46L-28.98 7.29L-29.66 3.60L-29.66 3.60L-29.86 1.01L-36.00 -0.52L-35.36 -6.75L-29.05 -7.01L-27.94 -10.60L-27.94 -10.60L-26.91 -12.98L-31.63 -17.19L-28.18 -22.41L-22.46 -19.71L-19.81 -22.37L-19.81 -22.37L-17.80 -24.00L-20.02 -29.92L-14.54 -32.93L-10.73 -27.89L-7.15 -29.01Z" fill="url(#gear-steel)" stroke="#c1e7e8" stroke-width="1.2"/><circle r="19.8" fill="none" stroke="#508492" stroke-width="3"/><circle r="10.26" fill="#193e4b" stroke="#e3f1ef" stroke-width="2"/></g><g transform="translate(-56 35) rotate(-8)"><path d="M-7.15 -29.01L-4.60 -29.52L-3.82 -35.80L2.43 -35.92L3.46 -29.68L7.15 -29.01L7.15 -29.01L9.64 -28.28L13.25 -33.47L18.85 -30.67L16.85 -24.67L19.81 -22.37L19.81 -22.37L21.68 -20.56L27.29 -23.48L30.94 -18.40L26.39 -14.01L27.94 -10.60L27.94 -10.60L28.75 -8.13L35.08 -8.11L35.95 -1.91L29.88 -0.14L29.66 3.60L29.66 3.60L29.24 6.17L34.83 9.12L32.72 15.01L26.52 13.76L24.59 16.97L24.59 16.97L23.02 19.05L26.60 24.26L22.00 28.50L17.09 24.51L13.89 26.46L13.89 26.46L11.53 27.56L12.28 33.84L6.23 35.46L3.74 29.64L0.00 29.88L0.00 29.88L-2.60 29.77L-4.86 35.67L-10.96 34.29L-10.46 27.99L-13.89 26.46L-13.89 26.46L-16.13 25.15L-20.88 29.33L-25.64 25.27L-22.27 19.92L-24.59 16.97L-24.59 16.97L-25.97 14.77L-32.12 16.27L-34.45 10.46L-28.98 7.29L-29.66 3.60L-29.66 3.60L-29.86 1.01L-36.00 -0.52L-35.36 -6.75L-29.05 -7.01L-27.94 -10.60L-27.94 -10.60L-26.91 -12.98L-31.63 -17.19L-28.18 -22.41L-22.46 -19.71L-19.81 -22.37L-19.81 -22.37L-17.80 -24.00L-20.02 -29.92L-14.54 -32.93L-10.73 -27.89L-7.15 -29.01Z" fill="url(#gear-steel)" stroke="#c1e7e8" stroke-width="1.2"/><circle r="19.8" fill="none" stroke="#508492" stroke-width="3"/><circle r="10.26" fill="#193e4b" stroke="#e3f1ef" stroke-width="2"/></g><g transform="translate(56 35) rotate(12)"><path d="M-7.15 -29.01L-4.60 -29.52L-3.82 -35.80L2.43 -35.92L3.46 -29.68L7.15 -29.01L7.15 -29.01L9.64 -28.28L13.25 -33.47L18.85 -30.67L16.85 -24.67L19.81 -22.37L19.81 -22.37L21.68 -20.56L27.29 -23.48L30.94 -18.40L26.39 -14.01L27.94 -10.60L27.94 -10.60L28.75 -8.13L35.08 -8.11L35.95 -1.91L29.88 -0.14L29.66 3.60L29.66 3.60L29.24 6.17L34.83 9.12L32.72 15.01L26.52 13.76L24.59 16.97L24.59 16.97L23.02 19.05L26.60 24.26L22.00 28.50L17.09 24.51L13.89 26.46L13.89 26.46L11.53 27.56L12.28 33.84L6.23 35.46L3.74 29.64L0.00 29.88L0.00 29.88L-2.60 29.77L-4.86 35.67L-10.96 34.29L-10.46 27.99L-13.89 26.46L-13.89 26.46L-16.13 25.15L-20.88 29.33L-25.64 25.27L-22.27 19.92L-24.59 16.97L-24.59 16.97L-25.97 14.77L-32.12 16.27L-34.45 10.46L-28.98 7.29L-29.66 3.60L-29.66 3.60L-29.86 1.01L-36.00 -0.52L-35.36 -6.75L-29.05 -7.01L-27.94 -10.60L-27.94 -10.60L-26.91 -12.98L-31.63 -17.19L-28.18 -22.41L-22.46 -19.71L-19.81 -22.37L-19.81 -22.37L-17.80 -24.00L-20.02 -29.92L-14.54 -32.93L-10.73 -27.89L-7.15 -29.01Z" fill="url(#gear-steel)" stroke="#c1e7e8" stroke-width="1.2"/><circle r="19.8" fill="none" stroke="#508492" stroke-width="3"/><circle r="10.26" fill="#193e4b" stroke="#e3f1ef" stroke-width="2"/></g>
+                  <g transform="translate(0 0) rotate(9)"><path d="M-7.02 -30.75L-4.51 -31.22L-3.75 -37.81L2.39 -37.93L3.39 -31.36L7.02 -30.75L7.02 -30.75L9.48 -30.08L13.03 -35.70L18.60 -33.13L16.66 -26.78L19.66 -24.66L19.66 -24.66L21.59 -22.99L27.23 -26.51L31.14 -21.78L26.63 -16.90L28.42 -13.68L28.42 -13.68L29.43 -11.35L36.03 -12.07L37.51 -6.11L31.33 -3.67L31.54 0.00L31.54 0.00L31.44 2.55L37.70 4.76L36.44 10.77L29.82 10.28L28.42 13.68L28.42 13.68L27.22 15.93L31.90 20.65L28.16 25.51L22.40 22.20L19.66 24.66L19.66 24.66L17.61 26.17L19.78 32.44L14.31 35.20L10.55 29.72L7.02 30.75L7.02 30.75L4.51 31.22L3.75 37.81L-2.39 37.93L-3.39 31.36L-7.02 30.75L-7.02 30.75L-9.48 30.08L-13.03 35.70L-18.60 33.13L-16.66 26.78L-19.66 24.66L-19.66 24.66L-21.59 22.99L-27.23 26.51L-31.14 21.78L-26.63 16.90L-28.42 13.68L-28.42 13.68L-29.43 11.35L-36.03 12.07L-37.51 6.11L-31.33 3.67L-31.54 0.00L-31.54 0.00L-31.44 -2.55L-37.70 -4.76L-36.44 -10.77L-29.82 -10.28L-28.42 -13.68L-28.42 -13.68L-27.22 -15.93L-31.90 -20.65L-28.16 -25.51L-22.40 -22.20L-19.66 -24.66L-19.66 -24.66L-17.61 -26.17L-19.78 -32.44L-14.31 -35.20L-10.55 -29.72L-7.02 -30.75Z" fill="#94ebdd" stroke="#c1e7e8" stroke-width="1.2"/><circle r="20.900000000000002" fill="none" stroke="#508492" stroke-width="3"/><circle r="10.829999999999998" fill="#193e4b" stroke="#e3f1ef" stroke-width="2"/></g>
+                  <circle r="12" fill="#479c9d" stroke="#d5f7f1" stroke-width="2.5"/>
+                </g>
+                <g transform="translate(127 287) rotate(-14)"><path d="M-20-10 5-26l22 10v12L1 12l-21-9z" fill="url(#gear-steel)" stroke="#cff3ee" stroke-width="1.4"/><path d="M-18-8 1 2l24-16M1 2v9" fill="none" stroke="#52979e" stroke-width="2"/></g>
+            </svg>
+          </div>
+          <figcaption>Ремонт АКПП</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 class="section-title" id="services-title">Услуги автосервиса</h2>
+        <ul class="service-list"><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-snow"/></svg></span><h3>Заправка и ремонт автокондиционера</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-exhaust"/></svg></span><h3>Ремонт выхлопной системы</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-disc"/></svg></span><h3>Ремонт тормозной системы</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg></span><h3>Ремонт пластиковых бамперов</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-gear"/></svg></span><h3>Ремонт АКПП</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-engine"/></svg></span><h3>Ремонт двигателя</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg></span><h3>Полное сервисное обслуживание</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-drop"/></svg></span><h3>Замена масла</h3></li></ul>
+      </div>
+    </section>
+    <section class="services" id="prices" aria-labelledby="prices-title"><div class="wrap"><h2 class="section-title" id="prices-title">Цены из карточки</h2><ul class="service-list"><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg></span><h3>Стоимость мойки кузова — 100–1500 ₽</h3></li></ul></div></section>
+    <section class="proof" id="why" aria-labelledby="why-title">
+      <div class="wrap proof-grid">
+        <h2 id="why-title">Почему мы</h2>
+        <dl class="facts">
+            <div class="fact"><dt>Рейтинг на Яндекс Картах</dt><dd>5,0</dd></div>
+            <div class="fact"><dt>Отзывы на Яндекс Картах</dt><dd>244</dd></div>
+            <div class="fact"><dt>Часы работы · ежедневно</dt><dd class="time">10:00–20:00</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contact-grid">
+          <div>
+            <h2 id="contacts-title">Контакты</h2>
+            <a class="number" href="tel:+79165591227" aria-label="Позвонить в «Лм-моторс» по номеру +7 (916) 559-12-27">+7 (916) 559-12-27</a>
+            <ul class="phone-list" aria-label="Дополнительные телефоны"><li><a href="tel:+79153522211">+7 (915) 352-22-11</a></li><li><a href="tel:+79165591127">+7 (916) 559-11-27</a></li></ul>
+            <div class="contact-actions"><a class="button secondary" href="https://wa.me/79153522211" aria-label="Связаться с «Лм-моторс» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a></div>
+            
+          </div>
+          <div>
+            <dl class="details">
+              <div><dt>Адрес</dt><dd><address>городской округ Люберцы, посёлок городского типа Малаховка, Комсомольская улица, 13А</address></dd></div>
+              <div><dt>Часы работы</dt><dd class="hours-lines"><span>ежедневно, 10:00–20:00</span></dd></div>
+            </dl>
+            <a class="button secondary map-link" href="https://yandex.ru/maps/org/lm_motors/127306555161/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-map"/></svg><span>Открыть на Яндекс Картах</span></a>
+          </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap foot-row"><span class="foot-name">Лм-моторс</span><small>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</small></div>
+    <div class="wrap foot-credit"><small>Концепт сделал Александр, веб-разработчик · <a href="https://mentalshinobi.github.io/">портфолио</a> · <a href="https://t.me/mental_sharaga">Telegram</a></small></div>
+  </footer>
+  <nav class="mobile-bar" aria-label="Связаться с «Лм-моторс»">
+    <a class="button primary" href="tel:+79165591227" aria-label="Связаться с «Лм-моторс» в Позвонить"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a><a class="button secondary" href="https://wa.me/79153522211" aria-label="Связаться с «Лм-моторс» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+  </nav>
+</body>
+</html>
