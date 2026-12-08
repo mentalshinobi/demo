@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Монэ — салон красоты, Монино | Наращивание ресниц</title>
+  <meta name="description" content="Монэ — салон красоты, Монино. городской округ Щёлково, рабочий посёлок Монино, Новинское шоссе, 4. Рейтинг 4,7, 112 отзывов на Яндекс Картах.">
+  <style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-block: 1.25rem 5.75rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+:root {
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mono: ui-monospace, Consolas, "Courier New", monospace;
+  --gutter: clamp(1rem, 4.5vw, 4rem);
+  --heading: var(--sans);
+  --round: .45rem;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--heading); }
+h2 { font-size: clamp(2rem, 2.8vw + 1.25rem, 3.75rem); line-height: 1.08; letter-spacing: -.042em; font-weight: var(--weight, 650); }
+address { font-style: normal; }
+.wrap { width: min(calc(100% - var(--gutter) - var(--gutter)), 78rem); margin-inline: auto; }
+.symbols { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+.ico { display: inline-block; flex: none; width: 1.18em; height: 1.18em; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.skip { position: fixed; top: .6rem; left: .65rem; z-index: 20; transform: translateY(-180%); padding: .6rem 1rem; color: var(--on-accent); background: var(--accent); }
+.skip:focus { transform: none; }
+.site-head { background: var(--paper); border-bottom: 1px solid var(--line); }
+.top { min-height: 3.9rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.identity { display: inline-flex; min-height: 44px; align-items: center; gap: .46rem; flex-shrink: 0; }
+.brand-mark { width: clamp(1.65rem, 3vw, 2.15rem); height: auto; color: var(--accent-ink); }
+.wordmark { font-family: var(--heading); font-size: clamp(1.12rem, 1.7vw, 1.7rem); font-weight: var(--brand-weight, 700); letter-spacing: -.05em; line-height: 1.1; }
+.head-nav { display: flex; gap: clamp(.65rem, 2.5vw, 2.15rem); align-items: center; }
+.head-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; font-weight: 550; color: var(--secondary); }
+.head-nav a:hover, .number:hover { color: var(--accent-ink); }
+.head-nav .why-link, .head-call { display: none; }
+.hero { position: relative; }
+.hero-layout { display: grid; align-items: center; gap: 1.65rem; padding-block: clamp(1.55rem, 4vw, 4rem); }
+.hero-copy, .art, .service, .contact-grid > *, .facts > * { min-width: 0; }
+.kicker { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; color: var(--accent-ink); font-size: .8rem; font-weight: 650; text-transform: uppercase; letter-spacing: .11em; }
+.kicker::before { content: ""; width: 1.9rem; height: 2px; background: currentColor; }
+h1 { margin-block: .85rem 1.05rem; font-size: var(--title-size, clamp(2.38rem, 3.48vw + 1.5rem, 4.85rem)); line-height: 1.01; letter-spacing: -.055em; font-weight: var(--weight, 700); }
+h1 .line, h1 em { display: block; }
+h1 em { font-style: var(--em-style, normal); color: var(--accent-ink); font-weight: inherit; }
+.intro { color: var(--secondary); max-width: 50ch; font-size: clamp(1rem, .45vw + .92rem, 1.2rem); line-height: 1.52; }
+.rating { display: flex; align-items: center; flex-wrap: wrap; gap: .46rem; margin-block: 1.08rem; font-size: .9rem; line-height: 1.45; }
+.rating .ico { width: 1.1rem; height: 1.1rem; color: var(--star, var(--accent-ink)); }
+.rating strong { font-family: var(--sans); font-size: 1.03rem; font-variant-numeric: tabular-nums; }
+.rating .count { padding-inline-start: .65rem; margin-left: .14rem; border-inline-start: 1px solid var(--edge); color: var(--secondary); }
+.actions, .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.button, .head-call { align-items: center; justify-content: center; gap: .45rem; min-height: 46px; border: 1px solid var(--edge); border-radius: var(--round); font-weight: 650; }
+.button { display: inline-flex; padding: .66rem clamp(.62rem, 1.45vw, 1.22rem); font-size: clamp(.875rem, .25vw + .82rem, 1rem); line-height: 1.18; text-align: center; }
+.button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.button.secondary, .head-call { background: var(--button-bg, transparent); color: var(--ink); }
+.button:hover, .head-call:hover { background: var(--hover); border-color: var(--accent-ink); color: var(--ink); }
+.button.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }
+.button:active { transform: translateY(1px); }
+.concept { display: inline-flex; align-items: flex-start; gap: .42rem; max-width: 31rem; margin-top: 1rem; padding: .42rem .61rem; border: 1px solid var(--line); border-radius: var(--badge-round, .35rem); background: var(--tag); color: var(--secondary); font-size: .78rem; line-height: 1.42; }
+.concept .ico { margin-top: .13rem; }
+.art { align-self: stretch; position: relative; display: flex; flex-direction: column; justify-content: center; }
+.art-frame { position: relative; isolation: isolate; overflow: hidden; height: clamp(13.5rem, 63vw, 22rem); background: var(--art-bg); }
+.art-frame > svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+figcaption { display: flex; align-items: center; gap: .65rem; margin-top: .67rem; font-size: .78rem; line-height: 1.35; color: var(--secondary); }
+figcaption::before { content: ""; width: 1.85rem; height: 1px; background: currentColor; }
+.services, .proof, .contact { padding-block: clamp(2.7rem, 5.3vw, 5rem); }
+.section-title { margin-bottom: clamp(1.2rem, 2.5vw, 2.2rem); }
+.service-list { display: grid; gap: .6rem; list-style: none; padding: 0; }
+.service { display: flex; align-items: center; gap: .85rem; min-height: 4.6rem; padding: 1rem; border: 1px solid var(--line); background: var(--surface); }
+.service-symbol { flex: 0 0 auto; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; color: var(--accent-ink); }
+.service-symbol .ico { width: 1.5rem; height: 1.5rem; }
+.service h3 { font-size: 1.05rem; line-height: 1.28; letter-spacing: -.016em; font-weight: 600; }
+.proof { background: var(--tint); border-block: 1px solid var(--line); }
+.proof-grid { display: grid; gap: 1.3rem; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem .8rem; }
+.fact { display: flex; flex-direction: column-reverse; gap: .35rem; padding-top: .7rem; border-top: 1px solid var(--edge); justify-content: flex-end; }
+.fact:last-child { grid-column: 1 / -1; }
+.fact dt, .details dt { color: var(--secondary); font-size: .88rem; line-height: 1.4; }
+.fact dd { font-family: var(--heading); font-size: clamp(1.85rem, 2.4vw + .75rem, 3rem); line-height: 1.1; font-weight: var(--weight, 650); letter-spacing: -.045em; }
+.contact-grid { display: grid; gap: 1.6rem; }
+.number { display: inline-flex; align-items: center; min-height: 44px; margin-block: .5rem .7rem; font-variant-numeric: lining-nums; font-family: var(--heading); font-weight: var(--weight, 650); letter-spacing: -.045em; font-size: clamp(1.55rem, 2.1vw + .9rem, 2.9rem); }
+.details { display: grid; gap: .85rem; }
+.details dd { margin-top: .2rem; font-size: 1.05rem; }
+.map-link { margin-top: 1.05rem; }
+.site-foot { border-top: 1px solid var(--line); padding-block: 1.2rem calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 2rem; }
+.foot-name { font-family: var(--heading); font-weight: var(--brand-weight, 700); }
+.site-foot small { color: var(--secondary); font-size: .79rem; }
+.mobile-bar { position: fixed; inset: auto 0 0; z-index: 5; border-top: 1px solid var(--edge); background: var(--paper); padding: .5rem max(.55rem, env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom, 0px)) max(.55rem, env(safe-area-inset-left)); display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: .38rem; }
+.mobile-bar .button { min-height: 44px; padding: .56rem .2rem; gap: .3rem; white-space: nowrap; font-size: .875rem; }
+@media (min-width: 36rem) {
+  .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts { grid-template-columns: 1fr 1fr 1.2fr; }
+  .fact:last-child { grid-column: auto; }
+}
+@media (min-width: 48rem) {
+  html { scroll-padding-bottom: 1.25rem; }
+  .mobile-bar { display: none; }
+  .top { min-height: 4.7rem; }
+  .head-nav .why-link, .head-call { display: inline-flex; }
+  .head-call { font-size: .9rem; padding: .6rem .9rem; }
+  .hero-layout { grid-template-columns: 1.1fr 1fr; gap: clamp(1.4rem, 3.8vw, 4rem); }
+  .art-frame { height: auto; aspect-ratio: 1.24; }
+  .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; gap: 4rem; }
+  .site-foot { padding-block: 1.5rem; }
+}
+@media (min-width: 64rem) {
+  .service-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .service { align-items: flex-start; flex-direction: column; min-height: 8.5rem; gap: 1.1rem; padding: 1.25rem; }
+  .service h3 { font-size: 1.15rem; }
+  .proof-grid { grid-template-columns: .75fr 2fr; align-items: start; gap: 2.25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a { transition: background-color .16s ease, color .16s ease, border-color .16s ease; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 27rem) {
+  .actions:has(> :nth-child(3)) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .33rem; }
+  .actions:has(> :nth-child(3)) .button { padding-inline: .19rem; gap: .28rem; font-size: .875rem; }
+}
+
+.identity { flex-shrink: 1; min-width: 0; }
+.brand-mark { flex: none; }
+.head-nav { flex: none; }
+.number, .head-call, .phone-list a { white-space: nowrap; }
+.actions:has(> :nth-child(3)) .button, .mobile-bar .button { min-width: 0; }
+.art-frame { height: auto; aspect-ratio: 27 / 19; }
+.art-frame > svg { width: 100%; height: 100%; display: block; }
+.fact dd.time { font-family: var(--sans); font-size: clamp(1.3rem, 2.2vw, 2.15rem); letter-spacing: -.038em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fact dd.schedule { display: grid; gap: .26rem; font-size: clamp(1.02rem, 1.45vw, 1.45rem); letter-spacing: -.025em; }
+.schedule span { display: flex; align-items: baseline; gap: .48rem; }
+.schedule b { width: 3.1em; color: var(--secondary); font: 550 .84rem/1.35 var(--sans); }
+.facts:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.facts:has(> :nth-child(2):last-child) .fact { grid-column: auto; }
+.contact-actions { margin-top: .45rem; }
+.phone-list { list-style: none; padding: 0; margin: -.25rem 0 .45rem; }
+.phone-list a, .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+.phone-list a { font: 600 clamp(1.05rem, 1.5vw, 1.35rem)/1.3 var(--sans); font-variant-numeric: tabular-nums; }
+.text-link, .phone-list a { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin-top: .35rem; }
+.contact-links a { color: var(--accent-ink); font-size: .96rem; overflow-wrap: anywhere; }
+.contact-links a:hover, .phone-list a:hover { color: var(--ink); }
+.hours-lines span { display: block; }
+.foot-row { flex-direction: column; align-items: flex-start; gap: .36rem; }
+.foot-credit { margin-top: .35rem; }
+.foot-credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.foot-credit a:hover { color: var(--ink); }
+@media (min-width: 48rem) {
+  .hero-layout { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); }
+  .foot-row { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 1.6rem; }
+  .foot-row small, .foot-credit { text-align: right; }
+}
+@media (max-width: 24rem) {
+  .top { gap: .4rem; }
+  .head-nav { gap: .55rem; }
+  .head-nav a { font-size: .82rem; }
+  .brand-mark { width: 1.4rem; }
+  .wordmark { font-size: 1.04rem; }
+}
+
+:root {
+  color-scheme: light;
+  --paper: #fff0f7; --ink: #3c2945; --secondary: #6b5070; --line: #e8cae7; --edge: #b28ab3;
+  --surface: #fff4f8; --tint: #f6deed; --tag: #f8e4f0; --accent: #7d3686; --accent-hover: #602868;
+  --accent-ink: #7f3488; --on-accent: #fff4f8; --focus: #6e3779; --hover: #f7dff0;
+  --art-bg: #edbad7;
+  --heading: var(--serif); --round: 2rem; --em-style: italic; --weight: 400; --brand-weight: 500; --title-size: clamp(2.65rem, 4.3vw + 1rem, 5.45rem);
+}
+
+.hero { background: radial-gradient(ellipse at 76% 34%, #f8d6e9, var(--paper) 64%); }
+.wordmark { letter-spacing: -.055em; }
+.kicker::before { width: .72rem; height: .72rem; border-radius: 55% 45% 60% 40%; background: var(--accent-ink); }
+.art-frame { border: 1px solid #cea1c3; border-radius: clamp(2.2rem, 5vw, 4.8rem) .8rem; }
+figcaption { justify-content: center; color: var(--accent-ink); }
+.service { border-radius: 1.5rem .4rem; }
+.service-symbol { border-radius: 50%; background: #f5dbec; }
+.service h3 { font-weight: 500; }
+.proof { border-color: #e6c4dd; }
+@media (max-width: 23rem) {
+  .actions:has(> :nth-child(3)) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+  .actions:has(> :nth-child(3)) .primary { grid-column: 1 / -1; }
+  .mobile-bar:has(> :nth-child(3)) { grid-template-columns: minmax(0, 1.09fr) minmax(0, 1fr) minmax(0, .91fr); }
+  .mobile-bar:has(> :nth-child(3)) .button { padding-inline: .12rem; gap: .2rem; }
+  .mobile-bar:has(> :nth-child(3)) .ico { width: 1rem; height: 1rem; }
+}
+  </style>
+</head>
+
+<body>
+  <svg class="symbols" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7 3 2.4 4.8-2.1 2.1c1.4 3 3.8 5.4 6.8 6.8l2.1-2.1L21 17l-.8 3.1c-.2.9-1 1.4-1.9 1.3C10 20.6 3.4 14 2.6 5.7c-.1-.9.4-1.7 1.3-1.9z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path d="m3 21 1.5-5a8.6 8.6 0 1 1 3.5 3.5z"/><path d="M9 7.7c-.8.1-1.4.8-1.2 1.8.6 3.3 3.2 6 6.5 6.8.9.2 1.6-.4 1.8-1.2l.1-.6-2.1-1-1 1c-1.6-.8-2.5-1.7-3.3-3.3l.8-.9-1-2.4z"/></symbol>
+      <symbol id="i-tg" viewBox="0 0 24 24"><path d="m2.8 10.1 17.7-6.7-3.1 16.9-5.8-4.5-2.9 2.7.3-5.1zM9 13.4l7.9-6.3-5.3 8.7"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="m2.8 6.2 6-2.6 6.4 2.7 6-2.6v14.4l-6 2.6-6.4-2.7-6 2.6zM8.8 3.6V18m6.4-11.7v14.4"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 1.5 3.1 6.3 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1z"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.7"/><path d="M12 11v5m0-8.5v.1"/></symbol>
+      <symbol id="i-foot" viewBox="0 0 24 24"><path d="M14.4 3.5q-2.7 0-3.3 4.7l-.7 6.1q-.1 2-3.4 3.1l-2 1q-1.6 1.2.4 2h7.8q2.4-.1 3.3-2.5l2.2-8.6q1.3-5.3-4.3-5.8Z"/><path d="M12.1 12.5q2.1 1.2 4.4.8"/></symbol>
+      <symbol id="i-nail" viewBox="0 0 24 24"><path d="M6.7 18.5V9.3A5.3 5.3 0 0 1 12 4a5.3 5.3 0 0 1 5.3 5.3v9.2M9 10V9a3 3 0 0 1 6 0v1q-3 2-6 0ZM6.7 16q5.3 1.8 10.6 0"/></symbol>
+      <symbol id="i-hand" viewBox="0 0 24 24"><path d="M6.4 12.8 4.9 8.4q-.6-2 1-2.4 1.1-.3 1.7 1.1L9 10.7 7.9 5q-.2-1.5 1-1.8 1.3-.3 1.7 1.2l1.5 5.3-.4-6q0-1.5 1.2-1.5 1.3 0 1.4 1.3l.8 6.3.8-4q.2-1.4 1.5-1.1 1.1.2.9 1.6l-1.1 7 1.4-1.5q1.1-1.1 2-.1.7.7.1 1.8l-3.2 5.4q-1.7 3.2-5.7 2.4-3.3-.7-5.4-4.6L4.2 13q-.6-1.2.5-1.8.8-.4 1.7 1.6Z"/></symbol>
+      <symbol id="i-brush" viewBox="0 0 24 24"><path d="m5 5 4-2 5 8-5.8 3.4-4.7-7.6zm5.9 8.5 2.6-1.5 5.5 8a1.5 1.5 0 0 1-2.4 1.7zM6 4.6l2.8 4.7M8 3.9l2.7 4.6"/></symbol>
+      <symbol id="i-swatch" viewBox="0 0 24 24"><rect x="3.3" y="3" width="6.1" height="17.7" rx="1.7"/><path d="m9.5 9.8 4.8-5.1 3.9 3.7-8.7 9.2m4.7-4.7h6.3v6.5h-12M3.4 8.1h5.9M3.4 12.3h5.9"/><circle cx="6.4" cy="17.9" r="0.7"/></symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.6C9.7 6.3 5.1 10.7 5.1 14.1a6.9 6.9 0 1 0 13.8 0c0-3.4-4.5-7.8-6.9-11.5zM8.2 14.1a3.7 3.7 0 0 0 3.7 3.8"/></symbol>
+    <symbol id="i-viber" viewBox="0 0 24 24"><path d="M7.5 3.8q4.7-1.6 9.5.1c2.6.9 3.8 3.2 3.8 7.3 0 3.8-1.3 6.4-4.3 7.3-2.2.6-4.4.7-6.1.5l-3.8 3 .3-4C4.5 16.9 3.3 15 3.3 11.1c0-3.6 1.4-6.3 4.2-7.3Z"/><path d="m8.2 8.3 1.4-.7 1.3 2-1 .9q1.1 2.4 3.6 3.5l1-1 1.9 1.3-.6 1.4q-.6.7-1.5.4-4.6-1.4-6.4-6-.4-1.1.3-1.8Zm5-1.5q3 .3 3.3 3.6"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.2 18 20 6"/></symbol></defs>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-head">
+    <div class="wrap top">
+      <a class="identity" href="#start" aria-label="Монэ, к началу страницы">
+        <svg class="brand-mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 23q3-12 8-14 3-2 3 1l-2 11Q23 3 27 6q2 3-4 14-4 8 1 7 4-1 8-8"/><circle cx="6" cy="27.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        <span class="wordmark">Монэ</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a class="why-link" href="#why">Почему мы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="head-call" href="tel:+79055889429" aria-label="Позвонить в «Монэ» по номеру +7 (905) 588-94-29"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>+7 (905) 588-94-29</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="kicker">Салон красоты <span aria-hidden="true">·</span> Монино</p>
+          <h1 id="hero-title"><span class="line">Наращивание</span> <em>ресниц</em></h1>
+          <p class="intro">Anti-age процедуры, аппаратная косметология лица и татуаж в салоне «Монэ».</p>
+          <p class="rating"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><strong>4,7</strong><span class="count">112 отзывов на Яндекс Картах</span></p>
+          <div class="actions"><a class="button primary" href="tel:+79055889429" aria-label="Связаться с «Монэ» в Позвонить"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a><a class="button secondary" href="https://wa.me/79055889429" aria-label="Связаться с «Монэ» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a></div>
+          <p class="concept"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</span></p>
+        </div>
+        <figure class="art">
+          <div class="art-frame">
+            <svg viewBox="0 0 540 380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Открытый стеклянный флакон лака, кисточка и мазок ягодного цвета" focusable="false">
+                <defs>
+                  <linearGradient id="polish-field" x1="0%" y1="0%" x2="95%" y2="100%"><stop offset="0%" stop-color="#f3c9de"/><stop offset="59%" stop-color="#e69bc9"/><stop offset="100%" stop-color="#cf7cb6"/></linearGradient>
+                  <linearGradient id="lacquer-glass" x1="0" x2="1" y1="0" y2=".18"><stop offset="0%" stop-color="#4a2256"/><stop offset="12%" stop-color="#994498"/><stop offset="28%" stop-color="#df90cd"/><stop offset="36%" stop-color="#a743a8"/><stop offset="62%" stop-color="#86308e"/><stop offset="83%" stop-color="#4b2057"/><stop offset="96%" stop-color="#af5aa9"/><stop offset="100%" stop-color="#e2a1cb"/></linearGradient>
+                  <linearGradient id="lacquer-cap" x1="0" x2="1" y1="0" y2=".1"><stop offset="0%" stop-color="#35253f"/><stop offset="17%" stop-color="#755177"/><stop offset="35%" stop-color="#a07c98"/><stop offset="50%" stop-color="#4a3151"/><stop offset="86%" stop-color="#2d2337"/><stop offset="100%" stop-color="#634567"/></linearGradient>
+                  <linearGradient id="neck" x1="0" x2="1" y1="0" y2="0"><stop offset="0%" stop-color="#b47aa6"/><stop offset="32%" stop-color="#ffd0e9"/><stop offset="52%" stop-color="#c18bb2"/><stop offset="76%" stop-color="#7a467e"/><stop offset="100%" stop-color="#e4a8ca"/></linearGradient>
+                </defs>
+                <rect width="540" height="380" fill="url(#polish-field)"/>
+                <circle cx="422" cy="66" r="115" fill="#f3acd4"/>
+                <path d="M-16 295Q121 151 242 194t306-52v241H-16Z" fill="#f3b7d8"/>
+                <path d="M-12 329q144-142 264-99t294-55" fill="none" stroke="#fbcbdc" stroke-width="2"/>
+                <path d="M264 293c55-66 128-89 163-67 19 13 1 32-28 40-21 7-47 14-57 28-9 12-3 18 9 23-38 4-59-5-87-24Z" fill="#84348f"/>
+                <path d="M281 291c36-38 86-69 129-64m-99 69c21-25 43-36 71-45" fill="none" stroke="#db85cf" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+                <ellipse cx="194" cy="310" rx="85" ry="11" fill="#a963a8" opacity=".4"/>
+                <g transform="rotate(-8 198 224)" stroke-linejoin="round">
+                  <path d="M171 153h48v24c0 11 31 12 38 32l10 69q2 21-15 25l-94 4q-18-1-19-20l-2-68q0-24 24-37l10-6Z" fill="url(#lacquer-glass)" stroke="#7b447e" stroke-width="2.8"/>
+                  <path d="M150 226q0-20 13-26m-10 42 3 36m80 16-66 4" fill="none" stroke="#f9badd" stroke-width="4" stroke-linecap="round" opacity=".84"/>
+                  <path d="M165 146h59v24q-30 9-59 0z" fill="url(#neck)" stroke="#985e97" stroke-width="2"/>
+                  <path d="M165 154q28 8 59 0m-59 8q30 8 59 0" fill="none" stroke="#915993" stroke-width="2.3"/>
+                  <ellipse cx="194.5" cy="146" rx="30" ry="8" fill="#e19dc2" stroke="#985b97" stroke-width="2"/>
+                  <ellipse cx="194.5" cy="146" rx="22.5" ry="4.3" fill="#5d3066"/>
+                </g>
+                <g transform="translate(325 125) rotate(32)" stroke-linejoin="round">
+                  <path d="M-24-87q24-8 48 0l-2 71q-20 10-44 0z" fill="url(#lacquer-cap)" stroke="#5c3b61" stroke-width="2"/>
+                  <ellipse cy="-87" rx="24" ry="5.5" fill="#957694"/>
+                  <path d="M-7-13h14l-2 62H-4Z" fill="url(#neck)" stroke="#9a6899" stroke-width="1.6"/>
+                  <path d="M-5 47h11q9 16 9 39-12 6-25 0 3-14 3-21z" fill="#7a3383" stroke="#662a70" stroke-width="2"/>
+                  <path d="m-2 59-4 24m8-24 1 24m4-23 4 22" stroke="#c977c2" stroke-linecap="round"/>
+                </g>
+            </svg>
+          </div>
+          
+        </figure>
+      </div>
+    </section>
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 class="section-title" id="services-title">Услуги салона</h2>
+        <ul class="service-list"><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Anti-age процедуры</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Аппаратная косметология лица</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Наращивание ресниц</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Татуаж</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Пилинг</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Инъекционные процедуры</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Коррекция бровей</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Очищение кожи</h3></li></ul>
+      </div>
+    </section>
+    <section class="services" id="prices" aria-labelledby="prices-title"><div class="wrap"><h2 class="section-title" id="prices-title">Цены из карточки</h2><ul class="service-list"><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Цена женской стрижки — от 1150 ₽</h3></li><li class="service"><span class="service-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><h3>Цена мужской стрижки — от 700 ₽</h3></li></ul></div></section>
+    <section class="proof" id="why" aria-labelledby="why-title">
+      <div class="wrap proof-grid">
+        <h2 id="why-title">Почему мы</h2>
+        <dl class="facts">
+            <div class="fact"><dt>Рейтинг на Яндекс Картах</dt><dd>4,7</dd></div>
+            <div class="fact"><dt>Отзывы на Яндекс Картах</dt><dd>112</dd></div>
+            <div class="fact"><dt>Часы работы · ежедневно</dt><dd class="time">8:00–21:00</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="contact" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contact-grid">
+          <div>
+            <h2 id="contacts-title">Контакты</h2>
+            <a class="number" href="tel:+79055889429" aria-label="Позвонить в «Монэ» по номеру +7 (905) 588-94-29">+7 (905) 588-94-29</a>
+            <ul class="phone-list" aria-label="Дополнительные телефоны"><li><a href="tel:+79091628151">+7 (909) 162-81-51</a></li></ul>
+            <div class="contact-actions"><a class="button secondary" href="https://wa.me/79055889429" aria-label="Связаться с «Монэ» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a></div>
+            
+          </div>
+          <div>
+            <dl class="details">
+              <div><dt>Адрес</dt><dd><address>городской округ Щёлково, рабочий посёлок Монино, Новинское шоссе, 4</address></dd></div>
+              <div><dt>Часы работы</dt><dd class="hours-lines"><span>ежедневно, 8:00–21:00</span></dd></div>
+            </dl>
+            <a class="button secondary map-link" href="https://yandex.ru/maps/org/mone/218612912858/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-map"/></svg><span>Открыть на Яндекс Картах</span></a>
+          </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap foot-row"><span class="foot-name">Монэ</span><small>Концепт, не официальный сайт. Сделан по открытым данным карточки на Яндекс Картах.</small></div>
+    <div class="wrap foot-credit"><small>Концепт сделал Александр, веб-разработчик · <a href="https://mentalshinobi.github.io/">портфолио</a> · <a href="https://t.me/mental_sharaga">Telegram</a></small></div>
+  </footer>
+  <nav class="mobile-bar" aria-label="Связаться с «Монэ»">
+    <a class="button primary" href="tel:+79055889429" aria-label="Связаться с «Монэ» в Позвонить"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>Позвонить</span></a><a class="button secondary" href="https://wa.me/79055889429" aria-label="Связаться с «Монэ» в WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+  </nav>
+</body>
+</html>
